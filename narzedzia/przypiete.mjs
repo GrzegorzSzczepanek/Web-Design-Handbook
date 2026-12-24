@@ -1,0 +1,8 @@
+// Cztery klatki z hero przypiętych do przewijania: znajduje sceny position:sticky i zrzuca je po kolei.
+import {chromium} from 'playwright';
+import fs from 'fs';fs.mkdirSync('praw',{recursive:true});
+const b=await chromium.launch({args:['--no-sandbox','--use-gl=swiftshader','--enable-unsafe-swiftshader'],...(process.env.HTTPS_PROXY?{proxy:{server:process.env.HTTPS_PROXY}}:{})});
+const Q=['https://www.apple.com/airpods-pro/','https://www.apple.com/apple-vision-pro/'];
+await Promise.all([0,1,2,3].map(async()=>{let u;while(u=Q.shift()){const p=await b.newPage({viewport:{width:1280,height:800}});try{const r=await p.goto(u,{waitUntil:'domcontentloaded',timeout:30000});await p.waitForTimeout(4000);const x=await p.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>getComputedStyle(e).position=='sticky'&&e.offsetHeight>450&&e.parentElement.offsetHeight>e.offsetHeight*1.6).slice(0,6).map(e=>{const q=e.parentElement.getBoundingClientRect();return [Math.round(q.top+scrollY),Math.round(q.height),e.offsetWidth,e.offsetHeight,(e.innerText||'').slice(0,40).replace(/\n/g,' ')]}));console.log(r.status(),p.url(),JSON.stringify(x));
+let k=0;for(const s of x.slice(0,2)){if(s[2]<600)continue;const n=p.url().replace(/.*\/\/(www\.)?/,'').replace(/\W+/g,'_').slice(0,24);for(let i=0;i<4;i++){const y=s[0]+(s[1]-800)*(i/3);let c=await p.evaluate(()=>scrollY);while(Math.abs(c-y)>5){const d=Math.max(-900,Math.min(900,y-c));await p.evaluate(d=>scrollBy({top:d,behavior:'instant'}),d);await p.waitForTimeout(120);const c2=await p.evaluate(()=>scrollY);if(c2==c)break;c=c2}await p.waitForTimeout(1500);await p.screenshot({path:`praw/pin-${n}-${k}${i}.jpg`,type:'jpeg',quality:82})}k++}
+}catch(e){console.log('X',u,e.message.slice(0,60))}await p.close()}}));await b.close();

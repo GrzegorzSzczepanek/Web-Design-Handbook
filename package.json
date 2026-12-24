@@ -7,7 +7,7 @@
     "buduj": "python3 build.py",
     "filmy": "python3 build.py --filmy",
     "przyklady": "node narzedzia/zrzuty.mjs .",
-    "strony": "node narzedzia/praw.mjs narzedzia/strony-1.txt && node narzedzia/praw.mjs narzedzia/strony-2.txt && node narzedzia/praw.mjs narzedzia/strony-telefon.txt --mobile && node narzedzia/praw2.mjs && node narzedzia/cale.mjs && python3 narzedzia/mk_praw.py && python3 build.py"
+    "strony": "node narzedzia/praw.mjs narzedzia/strony-1.txt && node narzedzia/praw.mjs narzedzia/strony-2.txt && node narzedzia/praw.mjs narzedzia/strony-telefon.txt --mobile && node narzedzia/praw2.mjs && node narzedzia/praw3.mjs && node narzedzia/serie.mjs && node narzedzia/przypiete.mjs && node narzedzia/cale.mjs && python3 narzedzia/muzea.py && python3 narzedzia/skladanki.py && python3 narzedzia/mk_praw.py && python3 build.py"
   },
   "devDependencies": { "playwright": "^1.56.0" }
 }

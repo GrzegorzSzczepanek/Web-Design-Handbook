@@ -1,13 +1,14 @@
 {
  "stat": {
-  "hasla": 237,
-  "dema": 160,
+  "hasla": 251,
+  "dema": 174,
+  "slop": 14,
   "palety": 72,
   "wada": 348,
   "marki": 130,
   "filmy": 84,
-  "prawdziwe": 186,
-  "zrodla": 294
+  "prawdziwe": 253,
+  "zrodla": 295
  },
  "zadania": [
   {
@@ -23,6 +24,7 @@
   {
    "t": "Strona wygląda jak z szablonu AI",
    "h": [
+    "strona-z-promptu-zrob-mi-nowoczesna-strone",
     "slady-ai-slopu-i-zamienniki",
     "kierunek-z-miejsca-i-tematu",
     "prompty-naprawcze",
@@ -162,7 +164,7 @@
     "st": "Fly By Jing",
     "u": "https://flybyjing.com/",
     "op": "Ciemna czerwień i żółć z opakowań na całej stronie. Cały sklep jest na jednym ekranie w dół.",
-    "h": 2722,
+    "h": 2800,
     "ob": 0
    },
    {
@@ -170,7 +172,7 @@
     "st": "Liquid Death",
     "u": "https://liquiddeath.com/",
     "op": "Woda sprzedawana jak metalowy zespół. Trzy produkty, żart i nic więcej.",
-    "h": 1897,
+    "h": 2800,
     "ob": 0
    },
    {
@@ -210,7 +212,7 @@
     "st": "Cyberpunk 2077",
     "u": "https://www.cyberpunk.net/",
     "op": "Żółć i czerń, ścięte rogi i poszarpane krawędzie między sekcjami. Strona wygląda jak interfejs z gry.",
-    "h": 1623,
+    "h": 2800,
     "ob": 0
    },
    {
@@ -218,7 +220,7 @@
     "st": "Stardew Valley",
     "u": "https://www.stardewvalley.net/",
     "op": "Tło przechodzi od nocnego nieba do ziemi, a dopiero potem jest opis gry.",
-    "h": 1515,
+    "h": 2800,
     "ob": 0
    },
    {
@@ -250,7 +252,7 @@
     "st": "Notion",
     "u": "https://www.notion.com/",
     "op": "Krótka strona. Ruchomy pokaz produktu robi robotę zamiast długich opisów.",
-    "h": 2553,
+    "h": 2800,
     "ob": 0
    },
    {
@@ -334,7 +336,6 @@
    {
     "img": "h-fishwife",
     "h": [
-     "hero-jak-plakat-z-jednym-obiektem",
      "maksymalizm-i-dopaminowe-kolory",
      "gorny-pasek-nawigacji"
     ],
@@ -398,16 +399,6 @@
     "ob": 0
    },
    {
-    "img": "olipop-0",
-    "h": [
-     "hero-podzielony"
-    ],
-    "st": "Olipop",
-    "u": "https://drinkolipop.com/",
-    "op": "Połowa kolor i tekst, połowa zdjęcie. Tu zdjęcie jeszcze się wczytuje.",
-    "ob": 0
-   },
-   {
     "img": "olipop-1",
     "h": [
      "hero-jako-katalog",
@@ -422,8 +413,7 @@
     "img": "olipop-2",
     "h": [
      "ilustrowana-scena",
-     "maksymalizm-i-dopaminowe-kolory",
-     "hero-jak-plakat-z-jednym-obiektem"
+     "maksymalizm-i-dopaminowe-kolory"
     ],
     "st": "Olipop",
     "u": "https://drinkolipop.com/",
@@ -433,7 +423,6 @@
    {
     "img": "liquiddeath-0",
     "h": [
-     "hero-jak-plakat-z-jednym-obiektem",
      "maksymalizm-i-dopaminowe-kolory"
     ],
     "st": "Liquid Death",
@@ -578,7 +567,6 @@
    {
     "img": "apple-3",
     "h": [
-     "hero-przypiety-do-przewijania",
      "porcjowanie-i-pamiec-robocza"
     ],
     "st": "Apple, AirPods Pro",
@@ -611,7 +599,6 @@
    {
     "img": "wise-0",
     "h": [
-     "styl-szwajcarski",
      "para-plakatowa-ciezki-display-i-neutralny-tekst",
      "hero-z-samej-typografii",
      "kontrast-tekstu-i-elementow"
@@ -661,7 +648,6 @@
     "img": "mailchimp-0",
     "h": [
      "rozbrajanie-obiekcji",
-     "opinie-klientow",
      "tekst-na-przycisku"
     ],
     "st": "Mailchimp",
@@ -686,7 +672,8 @@
      "hero-podzielony",
      "glina",
      "para-miekka-zaokraglony-i-przyjazny",
-     "ilustrowana-scena"
+     "ilustrowana-scena",
+     "tekst-na-przycisku"
     ],
     "st": "Duolingo",
     "u": "https://www.duolingo.com/",
@@ -733,8 +720,7 @@
     "img": "teenage-0",
     "h": [
      "katalog-techniczny",
-     "zestaw-ikon",
-     "rysunek-techniczny"
+     "zestaw-ikon"
     ],
     "st": "Teenage Engineering",
     "u": "https://teenage.engineering/products",
@@ -802,7 +788,6 @@
    {
     "img": "t-podpis",
     "h": [
-     "editorial-magazynowy",
      "przelamanie-siatki"
     ],
     "st": "Teenage Engineering, projekty",
@@ -813,7 +798,6 @@
    {
     "img": "gumroad-0",
     "h": [
-     "przyciski-i-ich-stany",
      "neo-brutalizm",
      "hero-wysrodkowany-z-produktem",
      "memphis"
@@ -849,7 +833,6 @@
    {
     "img": "gumroad-3",
     "h": [
-     "jak-to-dziala-w-krokach",
      "narracja-problem-i-historia"
     ],
     "st": "Gumroad",
@@ -860,7 +843,6 @@
    {
     "img": "g-pricing",
     "h": [
-     "cennik-na-stronie",
      "neo-brutalizm",
      "hero-z-samej-typografii",
      "para-jednorodna-jedna-rodzina-zmienna"
@@ -908,8 +890,7 @@
     "img": "404-graza",
     "h": [
      "regula-szczytu-i-konca",
-     "strona-404-i-ekran-bledu",
-     "efekt-odroznienia"
+     "strona-404-i-ekran-bledu"
     ],
     "st": "Graza, strona 404",
     "u": "https://www.graza.co/nie-ma",
@@ -919,8 +900,7 @@
    {
     "img": "404-duolingo",
     "h": [
-     "strona-404-i-ekran-bledu",
-     "komunikaty-bledow-ktore-pomagaja"
+     "strona-404-i-ekran-bledu"
     ],
     "st": "Duolingo, strona 404",
     "u": "https://www.duolingo.com/nie-ma-tego",
@@ -940,8 +920,7 @@
    {
     "img": "404-stripe",
     "h": [
-     "strona-404-i-ekran-bledu",
-     "komunikaty-bledow-ktore-pomagaja"
+     "strona-404-i-ekran-bledu"
     ],
     "st": "Stripe, strona 404",
     "u": "https://stripe.com/nie-ma",
@@ -951,7 +930,6 @@
    {
     "img": "404-mailchimp",
     "h": [
-     "komunikaty-bledow-ktore-pomagaja",
      "teksty-w-interfejsie"
     ],
     "st": "Mailchimp, strona 404",
@@ -1129,7 +1107,6 @@
      "wybor-kroju",
      "hero-z-samej-typografii",
      "editorial-magazynowy",
-     "ksiazkowa-elegancja",
      "listy-i-tabele-danych",
      "najechanie-na-karte"
     ],
@@ -1143,7 +1120,8 @@
     "h": [
      "para-wydawnicza-szeryf-i-czytelny-grotesk",
      "skala-modularna",
-     "editorial-magazynowy"
+     "editorial-magazynowy",
+     "ksiazkowa-elegancja"
     ],
     "st": "Locomotive",
     "u": "https://locomotive.ca/en",
@@ -1154,8 +1132,6 @@
     "img": "s37-0",
     "h": [
      "hero-z-samej-typografii",
-     "pelnoekranowe-menu-typograficzne",
-     "notka-od-zalozyciela",
      "styl-szwajcarski"
     ],
     "st": "37signals",
@@ -1168,7 +1144,8 @@
     "h": [
      "para-plakatowa-ciezki-display-i-neutralny-tekst",
      "plywajaca-wyspa",
-     "sekcja-problemu"
+     "sekcja-problemu",
+     "narracja-problem-i-historia"
     ],
     "st": "HEY",
     "u": "https://www.hey.com/",
@@ -1308,8 +1285,7 @@
      "tailwind-czy-wlasny-css",
      "hero-z-kodem-lub-terminalem",
      "para-jednorodna-jedna-rodzina-zmienna",
-     "siatka-i-kolumny",
-     "zmienne-css-i-tokeny"
+     "siatka-i-kolumny"
     ],
     "st": "Tailwind CSS",
     "u": "https://tailwindcss.com/",
@@ -1331,7 +1307,6 @@
     "img": "ghostty-0",
     "h": [
      "terminal-i-ascii",
-     "hero-jak-plakat-z-jednym-obiektem",
      "ruch-tekstu"
     ],
     "st": "Ghostty",
@@ -1367,8 +1342,7 @@
     "img": "josh-0",
     "h": [
      "profil-i-portfolio",
-     "ilustrowana-scena",
-     "estetyka-a-uzytecznosc"
+     "ilustrowana-scena"
     ],
     "st": "Josh W. Comeau",
     "u": "https://www.joshwcomeau.com/",
@@ -1378,10 +1352,7 @@
    {
     "img": "evil-0",
     "h": [
-     "terminal-i-ascii",
-     "vaporwave-i-synthwave",
-     "cyberpunk-i-hud",
-     "y2k-i-chrom"
+     "cyberpunk-i-hud"
     ],
     "st": "Evil Martians",
     "u": "https://evilmartians.com/",
@@ -1391,7 +1362,6 @@
    {
     "img": "astro-0",
     "h": [
-     "jasny-saas-z-gradientem",
      "gradient-i-tekstura-z-powodem",
      "hero-z-kodem-lub-terminalem"
     ],
@@ -1426,9 +1396,7 @@
    {
     "img": "motion-0",
     "h": [
-     "hero-z-filmem-lub-klatkami",
-     "sprezyna-w-css",
-     "czasy-i-krzywe-ruchu"
+     "hero-z-filmem-lub-klatkami"
     ],
     "st": "Motion",
     "u": "https://motion.dev/",
@@ -1461,8 +1429,7 @@
    {
     "img": "shadcn-0",
     "h": [
-     "bento",
-     "dobre-wartosci-domyslne"
+     "bento"
     ],
     "st": "shadcn/ui",
     "u": "https://ui.shadcn.com/",
@@ -1506,8 +1473,7 @@
    {
     "img": "stripe-2",
     "h": [
-     "bento",
-     "metoda-sanzo-wady-w-interfejsie"
+     "bento"
     ],
     "st": "Stripe",
     "u": "https://stripe.com/",
@@ -1518,7 +1484,8 @@
     "img": "notion-0",
     "h": [
      "hero-wysrodkowany-z-produktem",
-     "pierwsze-50-milisekund"
+     "pierwsze-50-milisekund",
+     "estetyka-a-uzytecznosc"
     ],
     "st": "Notion",
     "u": "https://www.notion.com/",
@@ -1529,7 +1496,6 @@
     "img": "raycast-0",
     "h": [
      "hero-wysrodkowany-z-produktem",
-     "szklo",
      "ciemny-interfejs-narzedzia"
     ],
     "st": "Raycast",
@@ -1686,9 +1652,7 @@
    {
     "img": "mob-stripe-0",
     "h": [
-     "landing-page-na-telefonie",
-     "punkty-lamania-i-zapytania-o-kontener",
-     "plynne-rozmiary"
+     "landing-page-na-telefonie"
     ],
     "st": "Stripe na telefonie",
     "u": "https://stripe.com/",
@@ -1699,7 +1663,6 @@
     "img": "mob-wise-0",
     "h": [
      "landing-page-na-telefonie",
-     "plynna-wielkosc-liter",
      "cele-dotyku"
     ],
     "st": "Wise na telefonie",
@@ -1710,8 +1673,7 @@
    {
     "img": "mob-gumroad-0",
     "h": [
-     "landing-page-na-telefonie",
-     "plynne-rozmiary"
+     "landing-page-na-telefonie"
     ],
     "st": "Gumroad na telefonie",
     "u": "https://gumroad.com/",
@@ -1721,8 +1683,7 @@
    {
     "img": "mob-duolingo-0",
     "h": [
-     "landing-page-na-telefonie",
-     "zapytania-kontenerowe"
+     "landing-page-na-telefonie"
     ],
     "st": "Duolingo na telefonie",
     "u": "https://www.duolingo.com/",
@@ -1798,8 +1759,7 @@
    {
     "img": "k-menubar",
     "h": [
-     "menu-kontekstowe",
-     "gorny-pasek-nawigacji"
+     "menu-kontekstowe"
     ],
     "st": "shadcn/ui, menubar",
     "u": "https://ui.shadcn.com/docs/components/menubar",
@@ -1872,7 +1832,6 @@
    {
     "img": "k-toast",
     "h": [
-     "optymistyczna-zmiana",
      "toast-i-komunikat-w-miejscu",
      "cofnij-zamiast-pytac"
     ],
@@ -1904,8 +1863,7 @@
    {
     "img": "k-pole",
     "h": [
-     "pole-i-uklad-formularza",
-     "walidacja-w-odpowiednim-momencie"
+     "pole-i-uklad-formularza"
     ],
     "st": "shadcn/ui, field",
     "u": "https://ui.shadcn.com/docs/components/field",
@@ -1988,7 +1946,8 @@
     "img": "k-alert",
     "h": [
      "toast-i-komunikat-w-miejscu",
-     "komunikaty-bledow-ktore-pomagaja"
+     "komunikaty-bledow-ktore-pomagaja",
+     "kolory-stanow"
     ],
     "st": "shadcn/ui, alert",
     "u": "https://ui.shadcn.com/docs/components/alert",
@@ -2022,8 +1981,7 @@
     "img": "e-dashboard",
     "h": [
      "ekran-glowny-aplikacji",
-     "gesty-panel-danych",
-     "skale-w-oklch"
+     "gesty-panel-danych"
     ],
     "st": "shadcn/ui, przykład panelu",
     "u": "https://ui.shadcn.com/examples/dashboard",
@@ -2034,7 +1992,6 @@
     "img": "e-login",
     "h": [
      "ekran-logowania",
-     "formularz-kontaktowy-ktory-ktos-wysle",
      "mniej-pol"
     ],
     "st": "shadcn/ui, przykład rejestracji",
@@ -2045,8 +2002,7 @@
    {
     "img": "404-vercel",
     "h": [
-     "ekran-logowania",
-     "kontrolki-wyboru"
+     "ekran-logowania"
     ],
     "st": "Vercel, logowanie",
     "u": "https://vercel.com/",
@@ -2105,8 +2061,7 @@
    {
     "img": "a-porownanie",
     "h": [
-     "porownanie",
-     "stany-skrajne-danych"
+     "porownanie"
     ],
     "st": "Apple, porównanie",
     "u": "https://www.apple.com/iphone/compare/",
@@ -2131,9 +2086,7 @@
     "h": [
      "prosty-jezyk-i-czytelny-sklad",
      "teksty-w-interfejsie",
-     "dlugosc-wiersza-i-interlinia",
-     "czytnik-ekranu-i-semantyka-html",
-     "powiekszanie-strony"
+     "dlugosc-wiersza-i-interlinia"
     ],
     "st": "GOV.UK, podatek od auta",
     "u": "https://www.gov.uk/vehicle-tax",
@@ -2163,8 +2116,7 @@
    {
     "img": "yope-0",
     "h": [
-     "zwodnicze-wzorce",
-     "stany-skrajne-danych"
+     "zwodnicze-wzorce"
     ],
     "st": "Yope",
     "u": "https://yope.me/",
@@ -2185,12 +2137,718 @@
     "img": "teadwent-0",
     "h": [
      "hero-w-kafelkach",
-     "siatka-css",
-     "proporcje-dominacji-koloru"
+     "siatka-css"
     ],
     "st": "Teenage Engineering",
     "u": "https://teenage.engineering/",
     "op": "Kalendarz adwentowy z grudnia 2026: siatka białych odlewów, bez opisów, tylko numery.",
+    "ob": 0
+   },
+   {
+    "img": "s-test-wise",
+    "h": [
+     "test-pieciu-sekund"
+    ],
+    "st": "Wise",
+    "u": "https://wise.com/",
+    "op": "Wielki nagłówek i kalkulator wystarczą: po pięciu sekundach wiesz, co to jest i co kliknąć.",
+    "ob": 0
+   },
+   {
+    "img": "s-test-playdate",
+    "h": [
+     "test-pieciu-sekund"
+    ],
+    "st": "Playdate",
+    "u": "https://play.date/",
+    "op": "Zostaje jeden obraz i cena. Rozmycie po prawej pokazuje, co przebija się bez czytania.",
+    "ob": 0
+   },
+   {
+    "img": "s-szkielet-hey",
+    "h": [
+     "szkielet-sekcji"
+    ],
+    "st": "HEY, cała strona",
+    "u": "https://www.hey.com/",
+    "op": "Cała strona z podpisanymi sekcjami. Opinie są od razu po obietnicy, a przed końcem jest list od szefa.",
+    "ob": 0
+   },
+   {
+    "img": "s-szkielet-wise",
+    "h": [
+     "szkielet-sekcji",
+     "narracja-problem-i-historia"
+    ],
+    "st": "Wise, cała strona",
+    "u": "https://wise.com/",
+    "op": "Ta sama metoda na stronie z kalkulatorem. Każda sekcja odpowiada na jedno pytanie.",
+    "ob": 0
+   },
+   {
+    "img": "s-zrodlo-wise",
+    "h": [
+     "dopasowanie-do-zrodla-ruchu"
+    ],
+    "st": "Wise, cztery strony",
+    "u": "https://wise.com/gb/send-money/send-money-to-poland",
+    "op": "Jedna firma, cztery wejścia i cztery nagłówki. Każdy zaczyna od tego, po co ktoś przyszedł.",
+    "ob": 0
+   },
+   {
+    "img": "s-dlugosc",
+    "h": [
+     "dlugosc-strony"
+    ],
+    "st": "Ghostty, Duolingo, Wise i Apple",
+    "u": "https://www.apple.com/airpods-pro/",
+    "op": "Cztery strony w tej samej skali. Darmowy terminal potrzebuje jednego ekranu, a słuchawki trzydziestu sześciu.",
+    "ob": 0
+   },
+   {
+    "img": "por-josh",
+    "h": [
+     "hero-z-portretem-wlasciciela"
+    ],
+    "st": "Josh W. Comeau, o mnie",
+    "u": "https://www.joshwcomeau.com/about-josh/",
+    "op": "Zdjęcie z gestem, imię i kilka zdań w pierwszej osobie. Strona „o mnie”, ale układ pasuje też do usług.",
+    "ob": 0
+   },
+   {
+    "img": "por-forleo-450",
+    "h": [
+     "hero-z-portretem-wlasciciela"
+    ],
+    "st": "Marie Forleo",
+    "u": "https://www.marieforleo.com/",
+    "op": "„I'm Marie” i zdjęcie wychodzące poza tło. Portret stoi zaraz pod pierwszym ekranem.",
+    "ob": 0
+   },
+   {
+    "img": "pl-playdate",
+    "h": [
+     "hero-jak-plakat-z-jednym-obiektem"
+    ],
+    "st": "Playdate",
+    "u": "https://play.date/",
+    "op": "Konsola na środku, płaskie tło i naklejka z ceną. Nic więcej.",
+    "ob": 0
+   },
+   {
+    "img": "pl-tp7",
+    "h": [
+     "hero-jak-plakat-z-jednym-obiektem"
+    ],
+    "st": "Teenage Engineering, TP-7",
+    "u": "https://teenage.engineering/products/tp-7",
+    "op": "Jedno zdjęcie i dwa słowa. Dyktafon pokazany przez człowieka, który mówi.",
+    "ob": 0
+   },
+   {
+    "img": "pl-ep133",
+    "h": [
+     "hero-jak-plakat-z-jednym-obiektem"
+    ],
+    "st": "Teenage Engineering, EP-133",
+    "u": "https://teenage.engineering/products/ep-133",
+    "op": "Zdjęcie jak z plakatu bokserskiego, a nazwa sprzętu udaje neon.",
+    "ob": 0
+   },
+   {
+    "img": "pl-pangram",
+    "h": [
+     "hero-z-samej-typografii",
+     "wybor-kroju"
+    ],
+    "st": "Pangram Pangram",
+    "u": "https://pangrampangram.com/",
+    "op": "Odlewnia krojów: nazwa fontu jest całym obrazem.",
+    "ob": 0
+   },
+   {
+    "img": "pl-typewolf",
+    "h": [
+     "wybor-kroju",
+     "para-wydawnicza-szeryf-i-czytelny-grotesk"
+    ],
+    "st": "Typewolf",
+    "u": "https://www.typewolf.com/",
+    "op": "Strona o doborze krojów. Każdy przykład ma podpisane użyte fonty.",
+    "ob": 0
+   },
+   {
+    "img": "kon-linear",
+    "h": [
+     "formularz-kontaktowy-ktory-ktos-wysle"
+    ],
+    "st": "Linear, kontakt",
+    "u": "https://linear.app/contact/sales",
+    "op": "Cztery pola, etykiety nad polami, a obok przycisku adres e-mail dla tych, którzy wolą napisać.",
+    "ob": 0
+   },
+   {
+    "img": "kon-cal",
+    "h": [
+     "formularz-kontaktowy-ktory-ktos-wysle",
+     "mniej-pol"
+    ],
+    "st": "Cal.com, kontakt",
+    "u": "https://cal.com/talk-to-sales",
+    "op": "Pierwsze pytanie to jedno kliknięcie. Dane kontaktowe są dopiero w następnym kroku.",
+    "ob": 0
+   },
+   {
+    "img": "kon-vercel",
+    "h": [
+     "formularz-kontaktowy-ktory-ktos-wysle"
+    ],
+    "st": "Vercel, kontakt",
+    "u": "https://vercel.com/contact/sales",
+    "op": "Po lewej powód, żeby napisać, po prawej pola. Dłuższy, bo to rozmowa z działem sprzedaży.",
+    "ob": 0
+   },
+   {
+    "img": "kon-stripe",
+    "h": [
+     "formularz-kontaktowy-ktory-ktos-wysle",
+     "kreator-krok-po-kroku"
+    ],
+    "st": "Stripe, kontakt",
+    "u": "https://stripe.com/contact/sales",
+    "op": "Dwa pola na start i pasek trzech kroków u góry.",
+    "ob": 0
+   },
+   {
+    "img": "s-wolno",
+    "h": [
+     "szybkosc-pierwszego-ekranu",
+     "progi-czasu-reakcji"
+    ],
+    "st": "GOV.UK i Mailchimp",
+    "u": "https://www.gov.uk/",
+    "op": "Te same strony na spowolnionym łączu. Zanim dojdzie krój pisma, GOV.UK pokazuje puste miejsca zamiast tekstu.",
+    "ob": 0
+   },
+   {
+    "img": "n-plausible",
+    "h": [
+     "pomiar-i-testy-a-b",
+     "gdzie-ludzie-odpadaja",
+     "gesty-panel-danych"
+    ],
+    "st": "Plausible, statystyki",
+    "u": "https://plausible.io/plausible.io",
+    "op": "Publiczny panel Plausible: liczba wizyt, źródła i strony, z których ludzie wychodzą.",
+    "ob": 0
+   },
+   {
+    "img": "s-pin-airpods",
+    "h": [
+     "hero-przypiety-do-przewijania",
+     "animacja-sterowana-przewijaniem"
+    ],
+    "st": "Apple, AirPods Pro, cztery klatki",
+    "u": "https://www.apple.com/airpods-pro/",
+    "op": "Cztery kolejne chwile tego samego ekranu. Obraz stoi, a zmienia go samo przewijanie.",
+    "ob": 0
+   },
+   {
+    "img": "s-pin-vision",
+    "h": [
+     "hero-przypiety-do-przewijania"
+    ],
+    "st": "Apple Vision Pro, cztery klatki",
+    "u": "https://www.apple.com/apple-vision-pro/",
+    "op": "Zdjęcie na pierwszym ekranie czeka, aż tekst na nie wjedzie.",
+    "ob": 0
+   },
+   {
+    "img": "s-pin-kino",
+    "h": [
+     "hero-przypiety-do-przewijania"
+    ],
+    "st": "Apple Vision Pro, cztery klatki",
+    "u": "https://www.apple.com/apple-vision-pro/",
+    "op": "Przewijanie działa jak kamera: od fotela do całej kabiny.",
+    "ob": 0
+   },
+   {
+    "img": "n-neu",
+    "h": [
+     "neumorfizm"
+    ],
+    "st": "Neumorphism.io",
+    "u": "https://neumorphism.io/",
+    "op": "Generator tego stylu. Dobrze widać też wadę: guzik prawie znika na tle.",
+    "ob": 0
+   },
+   {
+    "img": "n-ios",
+    "h": [
+     "szklo"
+    ],
+    "st": "Apple, iOS",
+    "u": "https://www.apple.com/os/ios/",
+    "op": "Apple, autor mody na szkło. Panel i ikony są przezroczyste, ale tekst leży na pełnym tle.",
+    "ob": 0
+   },
+   {
+    "img": "m-secesja",
+    "h": [
+     "art-nouveau-i-secesja"
+    ],
+    "st": "Aubrey Beardsley, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/637486",
+    "op": "Oryginał z epoki: plakat Aubreya Beardsleya z 1895 roku. Duże plamy, płynna linia i ręczne litery.",
+    "ob": 0
+   },
+   {
+    "img": "m-popova",
+    "h": [
+     "konstruktywizm"
+    ],
+    "st": "Lubow Popowa, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/753996",
+    "op": "Oryginał z epoki: projekt tkaniny Lubow Popowej z lat 1923 i 1924. Trzy kolory i sama geometria.",
+    "ob": 0
+   },
+   {
+    "img": "m-kanbara",
+    "h": [
+     "plakat-japonski-z-paleta-wady"
+    ],
+    "st": "Hiroshige, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/36937",
+    "op": "Oryginał z epoki: drzeworyt Hiroshige. Kilka płaskich plam i jeden mocny akcent.",
+    "ob": 0
+   },
+   {
+    "img": "m-shono",
+    "h": [
+     "plakat-japonski-z-paleta-wady"
+    ],
+    "st": "Hiroshige, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/36521",
+    "op": "Drugi drzeworyt Hiroshige. Deszcz to po prostu ukośne linie.",
+    "ob": 0
+   },
+   {
+    "img": "m-talerz",
+    "h": [
+     "rustykalne-rzemioslo"
+    ],
+    "st": "Talerz z lat 1790 do 1810, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/21284",
+    "op": "Oryginał z epoki: talerz z warsztatu rodziny Dennis. Dwa kolory gliny i rysunek z ręki.",
+    "ob": 0
+   },
+   {
+    "img": "m-talerz2",
+    "h": [
+     "rustykalne-rzemioslo"
+    ],
+    "st": "Talerz z lat 1825 do 1850, zbiory The Met",
+    "u": "https://www.metmuseum.org/art/collection/search/6046",
+    "op": "Napis lany glinką prosto na talerz. Nierówność jest tu zaletą.",
+    "ob": 0
+   },
+   {
+    "img": "f-graza",
+    "h": [
+     "stopka-jako-scena",
+     "finalne-wezwanie-do-dzialania"
+    ],
+    "st": "Graza, stopka",
+    "u": "https://www.graza.co/",
+    "op": "Logo na całą szerokość zamyka stronę jak podpis.",
+    "ob": 0
+   },
+   {
+    "img": "f-locomotive",
+    "h": [
+     "stopka-jako-scena"
+    ],
+    "st": "Locomotive, stopka",
+    "u": "https://locomotive.ca/en",
+    "op": "Adres pracowni złożony w rozmiarze nagłówka.",
+    "ob": 0
+   },
+   {
+    "img": "f-cal",
+    "h": [
+     "stopka-jako-scena"
+    ],
+    "st": "Cal.com, stopka",
+    "u": "https://cal.com/",
+    "op": "Nazwa jako okno, w którym widać film.",
+    "ob": 0
+   },
+   {
+    "img": "f-duolingo",
+    "h": [
+     "stopka-jako-scena"
+    ],
+    "st": "Duolingo, stopka",
+    "u": "https://www.duolingo.com/",
+    "op": "Stopka w kolorze marki na cały ekran.",
+    "ob": 0
+   },
+   {
+    "img": "f-hey",
+    "h": [
+     "stopka-jako-scena"
+    ],
+    "st": "HEY, stopka",
+    "u": "https://www.hey.com/",
+    "op": "Linki jako pigułki zamiast równych kolumn.",
+    "ob": 0
+   },
+   {
+    "img": "f2-linear",
+    "h": [
+     "finalne-wezwanie-do-dzialania"
+    ],
+    "st": "Linear, koniec strony",
+    "u": "https://linear.app/",
+    "op": "Dwa krótkie zdania i dwa przyciski na pustym tle.",
+    "ob": 0
+   },
+   {
+    "img": "f2-hey",
+    "h": [
+     "finalne-wezwanie-do-dzialania"
+    ],
+    "st": "HEY, koniec strony",
+    "u": "https://www.hey.com/",
+    "op": "Jedyny pełny kolor na całej stronie jest właśnie tutaj.",
+    "ob": 0
+   },
+   {
+    "img": "s-list-hey",
+    "h": [
+     "notka-od-zalozyciela"
+    ],
+    "st": "HEY, list szefa",
+    "u": "https://www.hey.com/",
+    "op": "List od szefa firmy na „kartce”, z podpisem na końcu.",
+    "ob": 0
+   },
+   {
+    "img": "n-37",
+    "h": [
+     "notka-od-zalozyciela"
+    ],
+    "st": "37signals",
+    "u": "https://37signals.com/01",
+    "op": "Jedno przekonanie na stronę, bez zdjęć i przycisków.",
+    "ob": 0
+   },
+   {
+    "img": "s-powody-wise",
+    "h": [
+     "jak-to-dziala-w-krokach"
+    ],
+    "st": "Wise",
+    "u": "https://wise.com/",
+    "op": "Trzy sposoby użycia, każdy z małym kawałkiem produktu i własnym przyciskiem.",
+    "ob": 0
+   },
+   {
+    "img": "n-twcolors",
+    "h": [
+     "skale-w-oklch",
+     "skad-brac-palety"
+    ],
+    "st": "Tailwind CSS, kolory",
+    "u": "https://tailwindcss.com/docs/colors",
+    "op": "Gotowe skale od 50 do 950. Każdy stopień ma podobną jasność w każdym kolorze.",
+    "ob": 0
+   },
+   {
+    "img": "n-shcolors",
+    "h": [
+     "skale-w-oklch",
+     "skad-brac-palety"
+    ],
+    "st": "shadcn/ui, kolory",
+    "u": "https://ui.shadcn.com/colors",
+    "op": "Te same skale do skopiowania w kilku zapisach, także w OKLCH.",
+    "ob": 0
+   },
+   {
+    "img": "n-radixcolors",
+    "h": [
+     "role-kolorow-i-tokeny",
+     "skad-brac-palety",
+     "neutralne-z-odcieniem"
+    ],
+    "st": "Radix Colors",
+    "u": "https://www.radix-ui.com/colors",
+    "op": "Dwanaście stopni i u góry podpis, do czego służy każdy: tło, ramka, tekst.",
+    "ob": 0
+   },
+   {
+    "img": "n-realtime",
+    "h": [
+     "skad-brac-palety",
+     "role-kolorow-i-tokeny"
+    ],
+    "st": "Realtime Colors",
+    "u": "https://www.realtimecolors.com/",
+    "op": "Zmieniasz pięć kolorów na dole i od razu widzisz całą stronę.",
+    "ob": 0
+   },
+   {
+    "img": "n-theming",
+    "h": [
+     "zmienne-css-i-tokeny",
+     "role-kolorow-i-tokeny"
+    ],
+    "st": "shadcn/ui, motywy",
+    "u": "https://ui.shadcn.com/docs/theming",
+    "op": "Nazwy mówią o roli, a nie o kolorze: tło, tekst, przycisk.",
+    "ob": 0
+   },
+   {
+    "img": "n-twtheme",
+    "h": [
+     "zmienne-css-i-tokeny"
+    ],
+    "st": "Tailwind CSS, motyw",
+    "u": "https://tailwindcss.com/docs/theme",
+    "op": "Jedna linijka w motywie tworzy od razu klasy tła, tekstu i wypełnienia.",
+    "ob": 0
+   },
+   {
+    "img": "s-dwa-stripe",
+    "h": [
+     "punkty-lamania-i-zapytania-o-kontener",
+     "plynne-rozmiary"
+    ],
+    "st": "Stripe, komputer i telefon",
+    "u": "https://stripe.com/",
+    "op": "Na telefonie przyciski idą pod siebie na całą szerokość, a gradient zostaje.",
+    "ob": 0
+   },
+   {
+    "img": "s-dwa-wise",
+    "h": [
+     "plynna-wielkosc-liter",
+     "plynne-rozmiary"
+    ],
+    "st": "Wise, komputer i telefon",
+    "u": "https://wise.com/",
+    "op": "Nagłówek zmniejsza się, ale dalej zajmuje całą szerokość.",
+    "ob": 0
+   },
+   {
+    "img": "s-dwa-duolingo",
+    "h": [
+     "punkty-lamania-i-zapytania-o-kontener"
+    ],
+    "st": "Duolingo, komputer i telefon",
+    "u": "https://www.duolingo.com/",
+    "op": "Dwie kolumny zamieniają się w jedną, a przyciski schodzą na dół, pod kciuk.",
+    "ob": 0
+   },
+   {
+    "img": "s-dwa-gumroad",
+    "h": [
+     "landing-page-na-telefonie",
+     "plynne-rozmiary"
+    ],
+    "st": "Gumroad, komputer i telefon",
+    "u": "https://gumroad.com/",
+    "op": "Monety zostają, tylko jest ich mniej.",
+    "ob": 0
+   },
+   {
+    "img": "k-przyciski",
+    "h": [
+     "przyciski-i-ich-stany"
+    ],
+    "st": "shadcn/ui, button",
+    "u": "https://ui.shadcn.com/docs/components/button",
+    "op": "Sześć odmian z jednej rodziny: od najmocniejszej do zwykłego linku.",
+    "ob": 0
+   },
+   {
+    "img": "n-errform",
+    "h": [
+     "walidacja-w-odpowiednim-momencie",
+     "komunikaty-bledow-ktore-pomagaja",
+     "pole-i-uklad-formularza"
+    ],
+    "st": "shadcn/ui, formularz z błędem",
+    "u": "https://ui.shadcn.com/docs/forms/react-hook-form",
+    "op": "Czerwona ramka i zdanie pod polem, które mówi, ile znaków brakuje.",
+    "ob": 0
+   },
+   {
+    "img": "n-goverr",
+    "h": [
+     "walidacja-w-odpowiednim-momencie",
+     "komunikaty-bledow-ktore-pomagaja"
+    ],
+    "st": "GOV.UK, błąd w formularzu",
+    "u": "https://www.gov.uk/find-local-council",
+    "op": "Błąd jest dwa razy: na górze strony i przy polu. Pole nie znika i nie czyści się po cichu.",
+    "ob": 0
+   },
+   {
+    "img": "n-pusto",
+    "h": [
+     "stany-skrajne-danych",
+     "widok-bez-danych"
+    ],
+    "st": "Gumroad, brak wyników",
+    "u": "https://gumroad.com/discover?query=qzxqzxqzx",
+    "op": "Brak wyników. Tu przydałaby się podpowiedź, co wpisać zamiast tego.",
+    "ob": 0
+   },
+   {
+    "img": "n-koszyk",
+    "h": [
+     "widok-bez-danych",
+     "ekran-cennika-i-koszyka"
+    ],
+    "st": "Graza, pusty koszyk",
+    "u": "https://www.graza.co/",
+    "op": "Pusty koszyk ma rysunek, żart i jeden przycisk do sklepu.",
+    "ob": 0
+   },
+   {
+    "img": "n-koszykfbj",
+    "h": [
+     "ekran-cennika-i-koszyka",
+     "niedokonczone-zadanie-i-bliskosc-celu"
+    ],
+    "st": "Fly By Jing, koszyk",
+    "u": "https://flybyjing.com/",
+    "op": "Pasek pokazuje, ile brakuje do darmowej dostawy, a przycisk zakupu jest jeden.",
+    "ob": 0
+   },
+   {
+    "img": "n-squoosh",
+    "h": [
+     "wgrywanie-plikow"
+    ],
+    "st": "Squoosh",
+    "u": "https://squoosh.app/",
+    "op": "Cały ekran jest polem na plik. Pod spodem są przykładowe zdjęcia do wypróbowania.",
+    "ob": 0
+   },
+   {
+    "img": "n-duckai",
+    "h": [
+     "czat-z-ai"
+    ],
+    "st": "Duck.ai",
+    "u": "https://duck.ai/",
+    "op": "Jedno pole na środku, trzy podpowiedzi pod nim i rozmowy w panelu bocznym.",
+    "ob": 0
+   },
+   {
+    "img": "n-airpokoj",
+    "h": [
+     "szczegoly-rekordu"
+    ],
+    "st": "Airbnb, strona mieszkania",
+    "u": "https://www.airbnb.com/",
+    "op": "Zdjęcia, nazwa, najważniejsze liczby, a cena i rezerwacja trzymają się prawej strony.",
+    "ob": 0
+   },
+   {
+    "img": "n-ustawienia",
+    "h": [
+     "ustawienia"
+    ],
+    "st": "shadcn/ui, okno ustawień",
+    "u": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+    "op": "Lista działów po lewej, treść po prawej, wszystko w jednym oknie.",
+    "ob": 0
+   },
+   {
+    "img": "n-focus",
+    "h": [
+     "klawiatura-i-widoczny-focus"
+    ],
+    "st": "GOV.UK, klawiatura",
+    "u": "https://www.gov.uk/",
+    "op": "Po wciśnięciu Tab link dostaje żółte tło i grubą kreskę. Nie da się zgubić miejsca.",
+    "ob": 0
+   },
+   {
+    "img": "n-powiekszenie",
+    "h": [
+     "powiekszanie-strony"
+    ],
+    "st": "GOV.UK, powiększenie",
+    "u": "https://www.gov.uk/vehicle-tax",
+    "op": "Ta sama strona powiększona dwa razy. Panel boczny schodzi na dół i nic nie ucieka w bok.",
+    "ob": 0
+   },
+   {
+    "img": "n-semantyka",
+    "h": [
+     "czytnik-ekranu-i-semantyka-html"
+    ],
+    "st": "GOV.UK, znaczniki",
+    "u": "https://www.gov.uk/vehicle-tax",
+    "op": "Czerwone ramki dorysowane przez nas: tak widzi stronę czytnik ekranu, po znacznikach.",
+    "ob": 0
+   },
+   {
+    "img": "n-privacy",
+    "h": [
+     "prywatnosc-jako-czesc-projektu"
+    ],
+    "st": "Apple, prywatność",
+    "u": "https://www.apple.com/privacy/",
+    "op": "Prywatność jako obietnica marki, a nie tylko regulamin w stopce.",
+    "ob": 0
+   },
+   {
+    "img": "n-easing",
+    "h": [
+     "czasy-i-krzywe-ruchu"
+    ],
+    "st": "Motion, krzywe ruchu",
+    "u": "https://motion.dev/docs/easing-functions",
+    "op": "Lista gotowych krzywych z wyjaśnieniem, co robi każda.",
+    "ob": 0
+   },
+   {
+    "img": "n-spring",
+    "h": [
+     "sprezyna-w-css"
+    ],
+    "st": "Motion, sprężyna",
+    "u": "https://motion.dev/docs/spring",
+    "op": "Opis sprężyny przez sztywność, tłumienie i masę.",
+    "ob": 0
+   },
+   {
+    "img": "s-motyw-vercel",
+    "h": [
+     "jasny-i-ciemny-motyw-w-jednej-linii",
+     "ciemny-motyw"
+    ],
+    "st": "Vercel, dwa motywy",
+    "u": "https://vercel.com/",
+    "op": "Po lewej wersja jasna, po prawej ciemna. Trójkąt dostaje poświatę zamiast cienia.",
+    "ob": 0
+   },
+   {
+    "img": "s-motyw-radix",
+    "h": [
+     "jasny-i-ciemny-motyw-w-jednej-linii",
+     "ciemny-motyw"
+    ],
+    "st": "Radix, dwa motywy",
+    "u": "https://www.radix-ui.com/",
+    "op": "Ten sam układ w obu motywach. Zmieniają się tylko role kolorów.",
     "ob": 0
    }
   ]
@@ -2256,6 +2914,12 @@
    "t": "Biblioteka źródeł",
    "ile": 0,
    "poz": 206
+  },
+  {
+   "n": "11",
+   "t": "AI slop: jak go rozpoznać i naprawić",
+   "ile": 14,
+   "poz": 0
   }
  ]
 }

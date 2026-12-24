@@ -278,7 +278,7 @@ Model, który widzi tylko kod, nie wie, że nagłówek łamie się na cztery lin
 
 Slop to wygląd, który powstaje, gdy nikt nie podjął decyzji. Pojedynczy ślad niczego nie przesądza, ale kilka naraz mówi odwiedzającemu, że stronę zrobił automat. Lista rozwija zestaw antywzorców projektu Impeccable.
 
-**Jak użyć:** Przejdź tabelę po każdej większej zmianie. Nie wystarczy usunąć ślad, trzeba wstawić w jego miejsce decyzję.
+**Jak użyć:** Zobacz, jak te ślady wyglądają, w rozdziale „AI slop: jak go rozpoznać i naprawić”. Potem przejdź tabelę po każdej większej zmianie. Nie wystarczy usunąć ślad, trzeba wstawić w jego miejsce decyzję.
 
 | Ślad | Co zamiast |
 |---|---|

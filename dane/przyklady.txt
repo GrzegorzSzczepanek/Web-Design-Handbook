@@ -22,16 +22,15 @@ c raycast | | Jeden czerwony obiekt w hero, potem aplikacja pokazana skrót po s
 graza-1 | para-z-krojem, hero-jak-plakat, proporcje-dominacji, efekt-odroznienia | Jedna limonkowa płaszczyzna i trzy butelki. Reszta strony jest kremowa, więc ten blok krzyczy sam.
 h-graza | hero-ze-zdjeciem, hero-z-filmem | Film z kuchni na cały ekran, tekst w dolnym rogu, jeden przycisk na dole.
 h-graza2 | organiczny, biel-jako, asymetria | Tekst rozbity na dwie przesunięte linie i rysunek oliwki. Reszta jest pusta.
-h-fishwife | hero-jak-plakat, maksymalizm, gorny-pasek | Karta z tekstem leży na zdjęciu, a kolory biorą się z puszek.
+h-fishwife | maksymalizm, gorny-pasek | Karta z tekstem leży na zdjęciu, a kolory biorą się z puszek.
 fishwife-3 | porownanie | Tabela porównawcza z humorem: puszka ryb kontra wino, świece i karty podarunkowe.
 fishwife-1 | karty | Zdjęcie, krótka nazwa, jedno zdanie. Kolor tła robi za kategorię.
 flybyjing-0 | maksymalizm, hero-podzielony | Tekst po lewej, produkt po prawej, wszystko w kolorach chili.
 flybyjing-2 | wyszukiwanie-i-filtry, bliskosc | Filtry ceny i odbiorcy jako pigułki, zaraz nad produktami.
 flybyjing-3 | hero-jako-katalog, listy-i-tabele, karty | Cena i przycisk są w tym samym miejscu na każdej karcie.
-olipop-0 | hero-podzielony | Połowa kolor i tekst, połowa zdjęcie. Tu zdjęcie jeszcze się wczytuje.
 olipop-1 | hero-jako-katalog, plynacy-pas | Smaki przewijane w bok, z zakładkami nad półką.
-olipop-2 | ilustrowana-scena, maksymalizm, hero-jak-plakat | Pięć puszek na lodowym tle. Kolory są różne, a kształt ten sam.
-liquiddeath-0 | hero-jak-plakat, maksymalizm | Dwie puszki, cztery słowa i kolor, którego nie da się przeoczyć.
+olipop-2 | ilustrowana-scena, maksymalizm | Pięć puszek na lodowym tle. Kolory są różne, a kształt ten sam.
+liquiddeath-0 | maksymalizm | Dwie puszki, cztery słowa i kolor, którego nie da się przeoczyć.
 liquiddeath-2 | sekcja-problemu | Problem jako obraz: ściana plastiku i trzy krótkie zdania na niej.
 liquiddeath-3 | stopka-jako, finalne-wezwanie | Przed stopką dwa duże kafle z następnym krokiem. Nagłówek kontaktu dalej żartuje.
 h-oatly | brutalizm-surowy, neo-brutalizm, zin | Cienkie czarne ramki, maszynowe pismo i układ jak pulpit z oknami. Zdjęcia się u mnie nie wczytały, ale szkielet dobrze widać.
@@ -44,39 +43,39 @@ mudita-2 | funkcje-naprzemienne, siatka-i-kolumny | Tekst i zdjęcie zamieniają
 mudita-0 | hero-ze-zdjeciem, japonski-minimalizm | Zdjęcie sytuacji zamiast samego produktu, tekst dopiero pod nim.
 apple-0 | minimalizm, hero-jak-plakat, obrazy-i-kadrowanie | Słuchawka w środku kręgów pokazuje, że wycisza. Cena i zakup w rogu.
 apple-1 | karty, przyklejone-elementy | Karuzela ważnych punktów, a pasek z zakupem zostaje na górze.
-apple-3 | hero-przypiety, porcjowanie | Funkcje są na liście, a obraz zmienia się po kliknięciu.
+apple-3 | porcjowanie | Funkcje są na liście, a obraz zmienia się po kliknięciu.
 applehome-1 | hero-wysrodkowany, prawo-hicka | Nazwa, jedno zdanie, dwa przyciski, produkt. Ten sam schemat w każdym bloku.
 applehome-2 | bento, uklad-bez-breakpointow | Duży kafel i mniejsze pod nim, wszystkie z tym samym układem tekstu.
-wise-0 | styl-szwajcarski, para-plakatowa, hero-z-samej, kontrast-tekstu | Ciężki, ściśnięty nagłówek w ciemnej zieleni na jasnej. Dwa kolory wystarczają.
+wise-0 | para-plakatowa, hero-z-samej, kontrast-tekstu | Ciężki, ściśnięty nagłówek w ciemnej zieleni na jasnej. Dwa kolory wystarczają.
 e-wise-kalk | hero-z-kalkulatorem, dobre-wartosci, prawo-teslera, liczby-w | Kalkulator ma już wpisaną kwotę i od razu pokazuje wynik oraz opłatę.
 wise-3 | porownanie, rozbrajanie, liczby-w | Ta sama kwota u Wise i w banku, obok siebie. Obiekcja o cenie znika.
 wisepl-0 | proporcje-dominacji, jedna-obietnica | Strona o opłatach mówi jedno: jesteśmy zbudowani, żeby było taniej.
-mailchimp-0 | rozbrajanie, opinie-klientow, tekst-na-przycisku | Okres próbny w przycisku, a oceny zaraz pod nim.
+mailchimp-0 | rozbrajanie, tekst-na-przycisku | Okres próbny w przycisku, a oceny zaraz pod nim.
 mailchimpcena-1 | cennik-na, ekran-cennika | Poleca jeden plan żółtym przyciskiem i etykietą, a pod spodem jest porównanie.
-duolingo-0 | hero-podzielony, glina, para-miekka, ilustrowana | Grupa postaci po lewej, jedno zdanie i dwa przyciski po prawej.
+duolingo-0 | hero-podzielony, glina, para-miekka, ilustrowana, tekst-na-przycisku | Grupa postaci po lewej, jedno zdanie i dwa przyciski po prawej.
 duolingo-1 | jedna-obietnica, para-miekka | Trzy słowa zamiast akapitu, a zaokrąglony krój pasuje do postaci.
 duolingo-2 | hero-z-ilustrowana, funkcje-naprzemienne | Ilustracja tłumaczy funkcję, a nie tylko zdobi.
 e-duolingo-start | niedokonczone, pierwsze-uruchomienie, kreator, mniej-pol, prawo-fittsa | Najpierw wybierasz język dużym kaflem. O konto pyta dopiero później.
-teenage-0 | katalog-techniczny, zestaw-ikon, rysunek-techniczny | Własne piktogramy w menu, produkt na czerni jak eksponat.
+teenage-0 | katalog-techniczny, zestaw-ikon | Własne piktogramy w menu, produkt na czerni jak eksponat.
 teenage-2 | luksus, ciemny-motyw | Światło rysuje tylko krawędzie sprzętu.
 teenageop-1 | hero-z-filmem, obrazy-i-kadrowanie, odslanianie | Ręka wysuwa pudełko i od razu znasz wielkość produktu.
 teenageop-3 | obrazy-i-kadrowanie, skeuomorfizm | Makro klawiszy: prawdziwy materiał zamiast udawanego.
 t-op1 | skeuomorfizm, hero-jak-plakat, styl-szwajcarski | Syntezator, z którego interfejsy biorą swoje pokrętła i klawisze.
 t-po | katalog-techniczny, hero-jako-katalog, gestosc | Sklep jak katalog części: numer, nazwa, cena i małe zdjęcie.
-t-podpis | editorial, przelamanie | Zdjęcie wychodzi poza kadr, a tekstu prawie nie ma.
-gumroad-0 | przyciski-i, neo-brutalizm, hero-wysrodkowany, memphis | Różowe monety latają wokół nagłówka, a przyciski są czarne i płaskie.
+t-podpis | przelamanie | Zdjęcie wychodzi poza kadr, a tekstu prawie nie ma.
+gumroad-0 | neo-brutalizm, hero-wysrodkowany, memphis | Różowe monety latają wokół nagłówka, a przyciski są czarne i płaskie.
 gumroad-1 | neo-brutalizm, funkcje-jako-bento | Czarne obrysy, płaskie kolory i kafle różnej wielkości.
 gumroad-2 | ilustrowana-scena, sekcja-problemu, memphis | „Zamiast budować firmę” i „zacznij sprzedawać”: problem i wyjście w dwóch rysunkach.
-gumroad-3 | jak-to-dziala, narracja | Kroki ułożone w pętlę, bo proces się powtarza.
-g-pricing | cennik-na, neo-brutalizm, hero-z-samej, para-jednorodna | Cennik ma własne hero: trzy słowa na żółtym i monety.
+gumroad-3 | narracja | Kroki ułożone w pętlę, bo proces się powtarza.
+g-pricing | neo-brutalizm, hero-z-samej, para-jednorodna | Cennik ma własne hero: trzy słowa na żółtym i monety.
 g-features | jak-to-dziala, neo-brutalizm, plynacy-pas | Kroki idą w poprzek strony jako pas ze strzałkami.
 g-discover | wyszukiwanie-i-filtry, plakietki, szkielety | Cena na metce, kategorie nad wynikami, wzór w miejscu wczytujących się okładek.
 404-gumroad | strona-404 | Postać z latarką szuka strony. Jeden link powrotny.
-404-graza | regula-szczytu, strona-404, efekt-odroznienia | Butelka wywija kozła na limonkowym tle i całość dalej wygląda jak marka.
-404-duolingo | strona-404, komunikaty-bledow | Smutna sowa i krótkie wyjaśnienie.
+404-graza | regula-szczytu, strona-404 | Butelka wywija kozła na limonkowym tle i całość dalej wygląda jak marka.
+404-duolingo | strona-404 | Smutna sowa i krótkie wyjaśnienie.
 404-astro | strona-404 | Domek na balonach i żart. Poniżej link do strony głównej.
-404-stripe | strona-404, komunikaty-bledow | Zamiast żartu sześć miejsc, do których pewnie ktoś chciał trafić.
-404-mailchimp | komunikaty-bledow, teksty-w-interfejsie | Przeprasza po ludzku i proponuje konkretne linki.
+404-stripe | strona-404 | Zamiast żartu sześć miejsc, do których pewnie ktoś chciał trafić.
+404-mailchimp | teksty-w-interfejsie | Przeprasza po ludzku i proponuje konkretne linki.
 h-posthog | stary-system, hero-z-zywym | Strona udaje pulpit: ikony po bokach, okno z treścią i pasek na górze.
 h-poolsuite | y2k, stary-system, vaporwave | Okienko instalatora ze starego komputera jako ekran wczytywania.
 stardew-0 | pixel-art, ilustrowana, hero-z-ilustrowana | Nocne niebo i logo z pikseli. Pierwszy ekran to scena z gry.
@@ -91,10 +90,10 @@ things-2 | spokojna-aplikacja, panel-boczny, hierarchia-przez | Listy po lewej, 
 pudding-0 | gazeta-codzienna, editorial, siatka-css | Numerowane wydania, data i okładka w ramce. Czyta się to jak pismo.
 pudding-1 | karty, editorial | Kolor okładki rozróżnia tematy, a krój tytułów jest zawsze ten sam.
 locomotive-0 | hero-ze-zdjeciem, przelamanie, luksus | Czerwony portret na cały ekran i nazwa złożona z dwóch krojów.
-locomotive-2 | wybor-kroju, hero-z-samej, editorial, ksiazkowa, listy-i-tabele, najechanie | Nazwy klientów jako wielka lista. Typografia zastępuje miniatury.
-locomotive-3 | para-wydawnicza, skala-modularna, editorial | Akapit w rozmiarze nagłówka i drobny tekst obok.
-s37-0 | hero-z-samej, pelnoekranowe, notka-od, styl-szwajcarski | Strona główna to 37 numerowanych zdań na niebieskim. Nic więcej nie trzeba.
-hey-0 | para-plakatowa, plywajaca-wyspa, sekcja-problemu | „W końcu naprawiliśmy pocztę”: problem i obietnica w jednym zdaniu, menu w pływającej pigułce.
+locomotive-2 | wybor-kroju, hero-z-samej, editorial, listy-i-tabele, najechanie | Nazwy klientów jako wielka lista. Typografia zastępuje miniatury.
+locomotive-3 | para-wydawnicza, skala-modularna, editorial, ksiazkowa | Akapit w rozmiarze nagłówka i drobny tekst obok.
+s37-0 | hero-z-samej, styl-szwajcarski | Strona główna to 37 numerowanych zdań na niebieskim. Nic więcej nie trzeba.
+hey-0 | para-plakatowa, plywajaca-wyspa, sekcja-problemu, narracja | „W końcu naprawiliśmy pocztę”: problem i obietnica w jednym zdaniu, menu w pływającej pigułce.
 hey-2 | opinie-klientow | Prawdziwe wpisy klientów z nazwiskiem, w lekko przesuniętej siatce.
 hey-3 | funkcje-naprzemienne, hero-z-zywym | Jedna funkcja i duży zrzut z prawdziwą treścią.
 stripecena-0 | cennik-na, para-jednorodna | Cena za transakcję, a nie za plan. Kolorowy pasek z boku rozróżnia produkty.
@@ -106,26 +105,26 @@ notioncena-2 | porownanie, przyklejone, liczby-w | Długa tabela, w której nag�
 cal-0 | hero-wysrodkowany, przelamanie, plywajaca-wyspa | Zdjęcie i zegar wstawione w środek zdania.
 cal-1 | hero-z-zywym, wybor-daty, pasek-zaufania | Kalendarz do rezerwacji zaraz pod nagłówkiem i logo klientów pod nim.
 calcena-0 | cennik-na, efekt-odroznienia | Jedna ciemna karta wśród jasnych pokazuje polecany plan.
-tailwind-0 | tailwind-czy, hero-z-kodem, para-jednorodna, siatka-i-kolumny, zmienne-css | Widoczne linie siatki i kod, który za chwilę zmieni kartę obok.
+tailwind-0 | tailwind-czy, hero-z-kodem, para-jednorodna, siatka-i-kolumny | Widoczne linie siatki i kod, który za chwilę zmieni kartę obok.
 tailwind-2 | pasek-zaufania, siatka-css | Duża ściana logo w równej siatce, wszystkie w czerni.
-ghostty-0 | terminal-i-ascii, hero-jak-plakat, ruch-tekstu | Duch z ASCII w oknie terminala i dwa przyciski. To cała strona.
+ghostty-0 | terminal-i-ascii, ruch-tekstu | Duch z ASCII w oknie terminala i dwa przyciski. To cała strona.
 rauno-0 | profil-i-portfolio, bauhaus, para-jednorodna | Zdanie o sobie wchodzi na żółte koło.
 rauno-1 | kinetyczna, bauhaus, animacja-sterowana | Koła i litery przesuwają się w bok jak plakaty na ścianie.
-josh-0 | profil-i-portfolio, ilustrowana, estetyka-a | Własna postać pod tęczą, a pod nią od razu artykuły.
-evil-0 | terminal-i-ascii, vaporwave, cyberpunk, y2k | Świecący napis, linie jak na radarze i pomarańcz na bordowym.
-astro-0 | jasny-saas, gradient-i-tekstura, hero-z-kodem | Fioletowa poświata tylko na górze i komenda do skopiowania pod przyciskiem.
+josh-0 | profil-i-portfolio, ilustrowana | Własna postać pod tęczą, a pod nią od razu artykuły.
+evil-0 | cyberpunk | Świecący napis, linie jak na radarze i pomarańcz na bordowym.
+astro-0 | gradient-i-tekstura, hero-z-kodem | Fioletowa poświata tylko na górze i komenda do skopiowania pod przyciskiem.
 astro-2 | porownanie, gesty-panel, kolory-stanow | Wykres słupkowy zamiast przymiotników. Kolor ma tylko własny wynik.
 astro-3 | hero-z-kodem, zakladki | Kod po lewej, gotowa karta po prawej.
-motion-0 | hero-z-filmem, sprezyna, czasy-i-krzywe | Biblioteka do animacji pokazuje animację, a nie opis.
+motion-0 | hero-z-filmem | Biblioteka do animacji pokazuje animację, a nie opis.
 radix-0 | jasny-saas, role-kolorow, bliskosc | Karty komponentów wystają zza krawędzi i mówią, że jest ich więcej.
 typeform-0 | gradient-i-tekstura, para-wydawnicza | Szeryfowy nagłówek na ciemnym fiolecie i trzy krótkie wejścia pod nim.
-shadcn-0 | bento, dobre-wartosci | Prawdziwe komponenty ułożone w mozaikę zamiast opisów.
+shadcn-0 | bento | Prawdziwe komponenty ułożone w mozaikę zamiast opisów.
 shadcn-1 | bento, gestosc | Karty różnej wysokości w kolumnach, każda z jednym zadaniem.
 stripe-0 | jasny-saas, gradient-i-tekstura, pasek-zaufania | Gradient wchodzi z jednego rogu, a reszta strony zostaje biała. Pod spodem przesuwa się pasek logo.
 stripe-1 | funkcje-jako-bento, bento | Każdy kafelek pokazuje fragment produktu, a nie ikonę.
-stripe-2 | bento, metoda-sanzo | Te same kolory gradientu wracają w kafelkach i spinają stronę.
-notion-0 | hero-wysrodkowany, pierwsze-50 | Krótki nagłówek, dwa przyciski i ucięty zrzut, który zachęca do przewijania.
-raycast-0 | hero-wysrodkowany, szklo, ciemny-interfejs | Jeden jasny przycisk jest najmocniejszym punktem ciemnego ekranu.
+stripe-2 | bento | Te same kolory gradientu wracają w kafelkach i spinają stronę.
+notion-0 | hero-wysrodkowany, pierwsze-50, estetyka-a | Krótki nagłówek, dwa przyciski i ucięty zrzut, który zachęca do przewijania.
+raycast-0 | hero-wysrodkowany, ciemny-interfejs | Jeden jasny przycisk jest najmocniejszym punktem ciemnego ekranu.
 raycast-1 | paleta-polecen, szklo, ciemny-interfejs | Okno wyszukiwania komend pokazane jako produkt.
 linear-0 | ciemny-interfejs, ciemny-motyw, hierarchia-przez, neutralne | Prawie bez koloru. Hierarchię budują jasność tekstu i cienkie linie.
 vercel-0 | hero-jak-plakat, styl-szwajcarski, biel-jako | Jeden czarny trójkąt, nagłówek po lewej, trzy krótkie linie po prawej.
@@ -139,27 +138,27 @@ mm-teenage | pelnoekranowe, katalog-techniczny | Menu Teenage Engineering na tel
 mm-stripe | pelnoekranowe, prawo-fittsa | Menu Stripe na telefonie: sześć pozycji i dwa przyciski przy kciuku.
 mm-apple | pelnoekranowe, wyszukiwanie-i-filtry | Wyszukiwarka Apple na telefonie: zanim coś wpiszesz, dostajesz skróty.
 mob-airbnb-0 | dolny-pasek, cele-dotyku | Airbnb na telefonie: wyszukiwarka na górze, stały pasek pozycji na dole.
-mob-stripe-0 | landing-page-na-telefonie, punkty-lamania, plynne-rozmiary | Ten sam gradient i tekst, a przyciski na całą szerokość.
-mob-wise-0 | landing-page-na-telefonie, plynna-wielkosc, cele-dotyku | Nagłówek zajmuje pół ekranu, przycisk jest duży i sam.
-mob-gumroad-0 | landing-page-na-telefonie, plynne-rozmiary | Monety zostają, ale przy krawędzi, żeby nie wchodziły na tekst.
-mob-duolingo-0 | landing-page-na-telefonie, zapytania-kontenerowe | Obraz, zdanie i przycisk, w kolejności czytania.
+mob-stripe-0 | landing-page-na-telefonie | Ten sam gradient i tekst, a przyciski na całą szerokość.
+mob-wise-0 | landing-page-na-telefonie, cele-dotyku | Nagłówek zajmuje pół ekranu, przycisk jest duży i sam.
+mob-gumroad-0 | landing-page-na-telefonie | Monety zostają, ale przy krawędzi, żeby nie wchodziły na tekst.
+mob-duolingo-0 | landing-page-na-telefonie | Obraz, zdanie i przycisk, w kolejności czytania.
 m-raycast-wyspa | plywajaca-wyspa, karty | Pasek Raycasta zostaje na górze jako osobna, przezroczysta płytka.
 m-tailwind-docs | panel-boczny, okruszki, dlugosc-wiersza | Dokumentacja: rozdziały po lewej, spis strony po prawej, wąski tekst w środku.
 m-mdn-toc | okruszki, prosty-jezyk, dlugosc-wiersza | Okruszki nad tekstem, a w spisie po prawej zaznaczona bieżąca sekcja.
 m-shadcn-cmdk | paleta-polecen | Otwarta paleta poleceń: najpierw podpowiedzi, potem wyniki.
 k-dropdown | menu-kontekstowe, wyskakujace | Otwarte menu z grupami, skrótami po prawej i oddzielonym wylogowaniem.
 k-context | menu-kontekstowe | Menu pod prawym przyciskiem myszy, otwarte przy kursorze.
-k-menubar | menu-kontekstowe, gorny-pasek | Pasek menu jak w programie na komputerze, z otwartym „File”.
+k-menubar | menu-kontekstowe | Pasek menu jak w programie na komputerze, z otwartym „File”.
 k-navmenu | mega-menu, wyskakujace | Małe mega menu: tytuł i zdanie opisu przy każdej pozycji.
 k-tabs | zakladki | Zakładki jako przełącznik w szarym torze. Aktywna jest biała.
 k-sidebar | panel-boczny | Gotowy panel boczny: zespół na górze, konto na dole, grupy w środku.
 k-dialog | okno-modalne, natywne-okno | Okno z dwoma polami, a tło jest rozmyte i przyciemnione.
 k-drawer | okno-modalne | Panel z boku: ta sama treść, ale widać, skąd się wzięła.
 k-popover | okno-modalne, wyskakujace | Małe okienko przy przycisku do szybkich ustawień.
-k-toast | optymistyczna, toast, cofnij-zamiast | Komunikat w rogu nie przerywa pracy.
+k-toast | toast, cofnij-zamiast | Komunikat w rogu nie przerywa pracy.
 k-tooltip | podpowiedz | Czarna etykieta z krótkim opisem i strzałką do przycisku.
 k-kalendarz | wybor-daty | Kalendarz otwierany z pola, dzień zaznaczony mocnym kolorem.
-k-pole | pole-i-uklad, walidacja | Etykieta nad polem, opis pod nią, krótkie pola w jednym rzędzie.
+k-pole | pole-i-uklad | Etykieta nad polem, opis pod nią, krótkie pola w jednym rzędzie.
 k-switch | kontrolki-wyboru | Trzy opcje do wyboru, wszystkie widoczne od razu.
 k-select | kontrolki-wyboru | Lista rozwijana na więcej niż kilka opcji.
 k-tabela | listy-i-tabele | Tabela z filtrem, zaznaczaniem i kwotą wyrównaną do prawej.
@@ -167,21 +166,90 @@ k-badge | plakietki, kolory-stanow | Cztery odmiany plakietki. Czerwień jest ty
 k-empty | widok-bez-danych | Ikona, zdanie i przycisk, od którego zaczyna się praca.
 k-skeleton | szkielety | Szare kształty w miejscu awatara i dwóch linii tekstu.
 k-spinner | szkielety, progi-czasu | Mały wskaźnik z opisem, co się właśnie dzieje.
-k-alert | toast, komunikaty-bledow | Komunikat w treści strony: ikona, tytuł, jedno zdanie.
+k-alert | toast, komunikaty-bledow, kolory-stanow | Komunikat w treści strony: ikona, tytuł, jedno zdanie.
 k-accordion | pytania-i-odpowiedzi | Pytania zwinięte, z cienką linią i strzałką po prawej.
 e-tasks | listy-i-tabele, gesty-panel, plakietki, wyszukiwanie-i-filtry | Lista zadań: filtr na górze, status z ikoną i jedna linia na rekord.
-e-dashboard | ekran-glowny, gesty-panel, skale-w-oklch | Cztery liczby na górze, wykres pod nimi, menu z boku.
-e-login | ekran-logowania, formularz-kontaktowy, mniej-pol | Jedno pole i jeden przycisk. Druga połowa jest dla marki.
-404-vercel | ekran-logowania, kontrolki-wyboru | Logowanie do Vercela: e-mail na górze, dalej duże przyciski z kontami.
+e-dashboard | ekran-glowny, gesty-panel | Cztery liczby na górze, wykres pod nimi, menu z boku.
+e-login | ekran-logowania, mniej-pol | Jedno pole i jeden przycisk. Druga połowa jest dla marki.
+404-vercel | ekran-logowania | Logowanie do Vercela: e-mail na górze, dalej duże przyciski z kontami.
 404-linear | ekran-logowania, mniej-pol, prawo-hicka | Logowanie do Linear: jeden sposób wyróżniony, reszta spokojna.
 e-airbnb | wyszukiwanie-i-filtry, prawo-jakoba, dobre-wartosci | Po kliknięciu „Gdzie” od razu są podpowiedzi miejsc.
 e-airbnb-lista | hero-jako-katalog, karty, wyszukiwanie-i-filtry, prawo-jakoba | Zdjęcie, cena, ocena. Filtry są nad listą i nic więcej nie przeszkadza.
 e-booking | wybor-daty, prawo-jakoba, gestosc | Dwa miesiące obok siebie, otwarte zaraz pod polem.
-a-porownanie | porownanie, stany-skrajne | Trzy modele w kolumnach, cena i zakup wysoko, szczegóły niżej.
+a-porownanie | porownanie | Trzy modele w kolumnach, cena i zakup wysoko, szczegóły niżej.
 h-govuk | wcag-2-2, prosty-jezyk, wzorce-skanowania, prawo-jakoba | Duży tekst, mocny kontrast i wyszukiwarka jako główna czynność.
-h-govczytaj | prosty-jezyk, teksty-w-interfejsie, dlugosc-wiersza, czytnik-ekranu, powiekszanie | Krótkie zdania, lista tego, co przygotować, i linki opisane słowami.
+h-govczytaj | prosty-jezyk, teksty-w-interfejsie, dlugosc-wiersza | Krótkie zdania, lista tego, co przygotować, i linki opisane słowami.
 govuk-0 | cookies | Baner cookies, w którym zgoda i odmowa wyglądają tak samo.
 fishwife-0 | cookies | Małe okno zgody na dole. Odmowa jest obok zgody, w tym samym rozmiarze.
-yope-0 | zwodnicze-wzorce, stany-skrajne | Okno na wejściu zasłania sklep. Informacja jest potrzebna, ale wystarczyłby pasek na górze.
+yope-0 | zwodnicze-wzorce | Okno na wejściu zasłania sklep. Informacja jest potrzebna, ale wystarczyłby pasek na górze.
 booking-0 | zwodnicze-wzorce | Prośba o logowanie zasłania wyszukiwarkę, zanim ktokolwiek zdąży jej użyć.
-teadwent-0 | hero-w-kafelkach, siatka-css, proporcje | Kalendarz adwentowy z grudnia 2026: siatka białych odlewów, bez opisów, tylko numery.
+teadwent-0 | hero-w-kafelkach, siatka-css | Kalendarz adwentowy z grudnia 2026: siatka białych odlewów, bez opisów, tylko numery.
+
+s-test-wise | test-pieciu-sekund | Wielki nagłówek i kalkulator wystarczą: po pięciu sekundach wiesz, co to jest i co kliknąć.
+s-test-playdate | test-pieciu-sekund | Zostaje jeden obraz i cena. Rozmycie po prawej pokazuje, co przebija się bez czytania.
+s-szkielet-hey | szkielet-sekcji | Cała strona z podpisanymi sekcjami. Opinie są od razu po obietnicy, a przed końcem jest list od szefa.
+s-szkielet-wise | szkielet-sekcji, narracja | Ta sama metoda na stronie z kalkulatorem. Każda sekcja odpowiada na jedno pytanie.
+s-zrodlo-wise | dopasowanie-do | Jedna firma, cztery wejścia i cztery nagłówki. Każdy zaczyna od tego, po co ktoś przyszedł.
+s-dlugosc | dlugosc-strony | Cztery strony w tej samej skali. Darmowy terminal potrzebuje jednego ekranu, a słuchawki trzydziestu sześciu.
+por-josh | hero-z-portretem | Zdjęcie z gestem, imię i kilka zdań w pierwszej osobie. Strona „o mnie”, ale układ pasuje też do usług.
+por-forleo-450 | hero-z-portretem | „I'm Marie” i zdjęcie wychodzące poza tło. Portret stoi zaraz pod pierwszym ekranem.
+pl-playdate | hero-jak-plakat | Konsola na środku, płaskie tło i naklejka z ceną. Nic więcej.
+pl-tp7 | hero-jak-plakat | Jedno zdjęcie i dwa słowa. Dyktafon pokazany przez człowieka, który mówi.
+pl-ep133 | hero-jak-plakat | Zdjęcie jak z plakatu bokserskiego, a nazwa sprzętu udaje neon.
+pl-pangram | hero-z-samej, wybor-kroju | Odlewnia krojów: nazwa fontu jest całym obrazem.
+pl-typewolf | wybor-kroju, para-wydawnicza | Strona o doborze krojów. Każdy przykład ma podpisane użyte fonty.
+kon-linear | formularz-kontaktowy | Cztery pola, etykiety nad polami, a obok przycisku adres e-mail dla tych, którzy wolą napisać.
+kon-cal | formularz-kontaktowy, mniej-pol | Pierwsze pytanie to jedno kliknięcie. Dane kontaktowe są dopiero w następnym kroku.
+kon-vercel | formularz-kontaktowy | Po lewej powód, żeby napisać, po prawej pola. Dłuższy, bo to rozmowa z działem sprzedaży.
+kon-stripe | formularz-kontaktowy, kreator | Dwa pola na start i pasek trzech kroków u góry.
+s-wolno | szybkosc-pierwszego, progi-czasu | Te same strony na spowolnionym łączu. Zanim dojdzie krój pisma, GOV.UK pokazuje puste miejsca zamiast tekstu.
+n-plausible | pomiar-i, gdzie-ludzie, gesty-panel | Publiczny panel Plausible: liczba wizyt, źródła i strony, z których ludzie wychodzą.
+s-pin-airpods | hero-przypiety, animacja-sterowana | Cztery kolejne chwile tego samego ekranu. Obraz stoi, a zmienia go samo przewijanie.
+s-pin-vision | hero-przypiety | Zdjęcie na pierwszym ekranie czeka, aż tekst na nie wjedzie.
+s-pin-kino | hero-przypiety | Przewijanie działa jak kamera: od fotela do całej kabiny.
+n-neu | neumorfizm | Generator tego stylu. Dobrze widać też wadę: guzik prawie znika na tle.
+n-ios | szklo | Apple, autor mody na szkło. Panel i ikony są przezroczyste, ale tekst leży na pełnym tle.
+m-secesja | art-nouveau | Oryginał z epoki: plakat Aubreya Beardsleya z 1895 roku. Duże plamy, płynna linia i ręczne litery.
+m-popova | konstruktywizm | Oryginał z epoki: projekt tkaniny Lubow Popowej z lat 1923 i 1924. Trzy kolory i sama geometria.
+m-kanbara | plakat-japonski | Oryginał z epoki: drzeworyt Hiroshige. Kilka płaskich plam i jeden mocny akcent.
+m-shono | plakat-japonski | Drugi drzeworyt Hiroshige. Deszcz to po prostu ukośne linie.
+m-talerz | rustykalne | Oryginał z epoki: talerz z warsztatu rodziny Dennis. Dwa kolory gliny i rysunek z ręki.
+m-talerz2 | rustykalne | Napis lany glinką prosto na talerz. Nierówność jest tu zaletą.
+f-graza | stopka-jako, finalne-wezwanie | Logo na całą szerokość zamyka stronę jak podpis.
+f-locomotive | stopka-jako | Adres pracowni złożony w rozmiarze nagłówka.
+f-cal | stopka-jako | Nazwa jako okno, w którym widać film.
+f-duolingo | stopka-jako | Stopka w kolorze marki na cały ekran.
+f-hey | stopka-jako | Linki jako pigułki zamiast równych kolumn.
+f2-linear | finalne-wezwanie | Dwa krótkie zdania i dwa przyciski na pustym tle.
+f2-hey | finalne-wezwanie | Jedyny pełny kolor na całej stronie jest właśnie tutaj.
+s-list-hey | notka-od | List od szefa firmy na „kartce”, z podpisem na końcu.
+n-37 | notka-od | Jedno przekonanie na stronę, bez zdjęć i przycisków.
+s-powody-wise | jak-to-dziala | Trzy sposoby użycia, każdy z małym kawałkiem produktu i własnym przyciskiem.
+n-twcolors | skale-w-oklch, skad-brac | Gotowe skale od 50 do 950. Każdy stopień ma podobną jasność w każdym kolorze.
+n-shcolors | skale-w-oklch, skad-brac | Te same skale do skopiowania w kilku zapisach, także w OKLCH.
+n-radixcolors | role-kolorow, skad-brac, neutralne | Dwanaście stopni i u góry podpis, do czego służy każdy: tło, ramka, tekst.
+n-realtime | skad-brac, role-kolorow | Zmieniasz pięć kolorów na dole i od razu widzisz całą stronę.
+n-theming | zmienne-css, role-kolorow | Nazwy mówią o roli, a nie o kolorze: tło, tekst, przycisk.
+n-twtheme | zmienne-css | Jedna linijka w motywie tworzy od razu klasy tła, tekstu i wypełnienia.
+s-dwa-stripe | punkty-lamania, plynne-rozmiary | Na telefonie przyciski idą pod siebie na całą szerokość, a gradient zostaje.
+s-dwa-wise | plynna-wielkosc, plynne-rozmiary | Nagłówek zmniejsza się, ale dalej zajmuje całą szerokość.
+s-dwa-duolingo | punkty-lamania | Dwie kolumny zamieniają się w jedną, a przyciski schodzą na dół, pod kciuk.
+s-dwa-gumroad | landing-page-na, plynne-rozmiary | Monety zostają, tylko jest ich mniej.
+k-przyciski | przyciski-i | Sześć odmian z jednej rodziny: od najmocniejszej do zwykłego linku.
+n-errform | walidacja, komunikaty-bledow, pole-i | Czerwona ramka i zdanie pod polem, które mówi, ile znaków brakuje.
+n-goverr | walidacja, komunikaty-bledow | Błąd jest dwa razy: na górze strony i przy polu. Pole nie znika i nie czyści się po cichu.
+n-pusto | stany-skrajne, widok-bez | Brak wyników. Tu przydałaby się podpowiedź, co wpisać zamiast tego.
+n-koszyk | widok-bez, ekran-cennika | Pusty koszyk ma rysunek, żart i jeden przycisk do sklepu.
+n-koszykfbj | ekran-cennika, niedokonczone | Pasek pokazuje, ile brakuje do darmowej dostawy, a przycisk zakupu jest jeden.
+n-squoosh | wgrywanie-plikow | Cały ekran jest polem na plik. Pod spodem są przykładowe zdjęcia do wypróbowania.
+n-duckai | czat-z-ai | Jedno pole na środku, trzy podpowiedzi pod nim i rozmowy w panelu bocznym.
+n-airpokoj | szczegoly-rekordu | Zdjęcia, nazwa, najważniejsze liczby, a cena i rezerwacja trzymają się prawej strony.
+n-ustawienia | ustawienia | Lista działów po lewej, treść po prawej, wszystko w jednym oknie.
+n-focus | klawiatura | Po wciśnięciu Tab link dostaje żółte tło i grubą kreskę. Nie da się zgubić miejsca.
+n-powiekszenie | powiekszanie | Ta sama strona powiększona dwa razy. Panel boczny schodzi na dół i nic nie ucieka w bok.
+n-semantyka | czytnik-ekranu | Czerwone ramki dorysowane przez nas: tak widzi stronę czytnik ekranu, po znacznikach.
+n-privacy | prywatnosc | Prywatność jako obietnica marki, a nie tylko regulamin w stopce.
+n-easing | czasy-i-krzywe | Lista gotowych krzywych z wyjaśnieniem, co robi każda.
+n-spring | sprezyna | Opis sprężyny przez sztywność, tłumienie i masę.
+s-motyw-vercel | jasny-i-ciemny, ciemny-motyw | Po lewej wersja jasna, po prawej ciemna. Trójkąt dostaje poświatę zamiast cienia.
+s-motyw-radix | jasny-i-ciemny, ciemny-motyw | Ten sam układ w obu motywach. Zmieniają się tylko role kolorów.

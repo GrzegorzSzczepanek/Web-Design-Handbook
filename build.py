@@ -33,22 +33,25 @@ for f in sorted(glob.glob('tresc/[0-9][0-9]-*.md')):
     for nr,l in enumerate(open(f,encoding='utf-8').read().split('\n'),1):
         if fence is not None:
             if l.strip()=='```':
-                if fence[0]=='demo':
+                if fence[0] in('demo','slop'):
                     if h is None: BL.append(f'{f}:{nr}: demo poza hasłem')
                     else:
                         d='\n'.join(fence[2])
                         for zle in (r'<script',r'\son\w+=',r'<img',r'<iframe',r'url\(\s*["\']?http',r'@import',r'(?:^|[}\s,])(?:html|body|:root)\s*[{,]'):
                             if re.search(zle,d,re.I): OST.append(f'{h["id"]}: demo zawiera {zle}')
-                        if 'demo' in h: OST.append(f'{h["id"]}: drugie demo pominięte')
-                        else: h['demo']=d;h['fonty']=fence[1]
+                        if fence[0]=='slop': h['slop']=d;h['sfonty']=fence[1]
+                        elif 'demo' in h: OST.append(f'{h["id"]}: drugie demo pominięte')
+                        else:
+                            h['demo']=d;h['fonty']=fence[1]
+                            if fence[4]: h['wsk']=fence[4]
                 else: buf+=['```'+fence[1]]+fence[2]+['```']
                 fence=None
             else: fence[2].append(l)
             continue
         m=re.match(r'\s*```(\w*)(.*)$',l)
         if m:
-            if m.group(1)=='demo':
-                zrzuc();q=re.search(r'fonts="([^"]*)"',m.group(2));fence=('demo',q.group(1) if q else '',[],nr)
+            if m.group(1) in('demo','slop'):
+                zrzuc();q=re.search(r'fonts="([^"]*)"',m.group(2));w=re.search(r'wsk="([^"]*)"',m.group(2));fence=(m.group(1),q.group(1) if q else '',[],nr,w.group(1) if w else '')
             else: fence=('kod',m.group(1),[],nr)
             continue
         if l.startswith('### '):
@@ -140,7 +143,7 @@ if '--filmy' in sys.argv:
             OST.append(f'film {i}: {e}')
             if os.path.exists(p): os.remove(p)
     with ThreadPoolExecutor(8) as ex: list(ex.map(pob,filmy))
-stat={'hasla':len(H),'dema':sum('demo' in h for _,_,h in H),'palety':len(P),'wada':len(W),'marki':len(M),'filmy':len(filmy),'prawdziwe':len(PR['cale'])+len(PR['kadry']),
+stat={'hasla':len(H),'dema':sum('demo' in h for _,_,h in H),'slop':sum('slop' in h for _,_,h in H),'palety':len(P),'wada':len(W),'marki':len(M),'filmy':len(filmy),'prawdziwe':len(PR['cale'])+len(PR['kadry']),
  'zrodla':len({z['u'] for _,_,h in H for z in h['z']}|{x['u'] for c in R for s in c['sek'] for x in s['l'] if x['u']})}
 json.dump({'stat':stat,'zadania':zad,'prawdziwe':PR,'yt':[i for i in filmy if os.path.exists(f'site/img/yt-{i}.jpg')],
  'rozdzialy':[{'n':c['n'],'t':c['t'],'ile':sum(len(s['h']) for s in c['sek']),'poz':sum(len(s['l']) for s in c['sek'])} for c in R]},open('site/dane/spis.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
@@ -173,7 +176,8 @@ for c in R:
                 shutil.copy(f"site/img/pr-{x['img']}.jpg",V+'/obrazki/');o.append(f"![[pr-{x['img']}.jpg]]\n*[{x['st']}]({x['u']}), zrzut z grudnia 2026. {x['op']}*")
             if 'demo' in h:
                 g=obr(h['id'])
-                if g: o.append(f'![[{g}]]\n*Nasz przykład, nie istniejąca strona.*')
+                if 'slop' in h and (gs:=obr(h['id']+'-slop')): o.append(f'**Slop, zrobiony celowo źle przez nas:**\n![[{gs}]]\n\n**Ta sama treść po poprawce:**')
+                if g: o.append(f'![[{g}]]\n*Nasz przykład, nie istniejąca strona.*'+(f"\n\n{h['wsk']}" if 'wsk' in h else ''))
                 else: bez.append(h['id'])
             if len(cz)>1: o.append(nieo(cz[1]))
             if 'demo' in h: o.append('> [!code]- Kod przykładu'+(f" (fonty: {h['fonty']})" if h['fonty'] else '')+'\n> ```html\n'+cyt(h['demo'])+'\n> ```')

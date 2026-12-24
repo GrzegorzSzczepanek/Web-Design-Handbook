@@ -6,9 +6,10 @@ Wiesz, że strona ma wyglądać lepiej, ale nie wiesz, jak to nazwać? Tu znajdz
 
 ## Co jest w środku
 
-- **237 haseł** w dziesięciu rozdziałach. Każde mówi, co to jest, jak tego użyć, na co uważać i co wkleić do AI.
-- **186 przykładów z prawdziwych stron**, od sklepu z oliwą po Stripe, opisanych przy hasłach, których dotyczą.
-- **160 własnych przykładów** w HTML i CSS, które można powiększyć i skopiować.
+- **251 haseł** w jedenastu rozdziałach. Każde mówi, co to jest, jak tego użyć, na co uważać i co wkleić do AI.
+- **Galeria AI slopu**: 14 typowych wyników promptu „zrób mi nowoczesną stronę”, zrobionych celowo źle, z przełącznikiem na wersję po poprawce, listą kontrolną i promptem naprawczym.
+- **253 przykłady z prawdziwych stron**, od sklepu z oliwą po Stripe, opisanych przy hasłach, których dotyczą.
+- **174 własne przykłady** w HTML i CSS, które można powiększyć i skopiować.
 - **72 palety z rolami kolorów** i **348 kombinacji Sanzo Wady**, pokazane od razu na stronie, w panelu i w artykule.
 - **Kolory 130 znanych marek** i biblioteka książek, kanałów, artykułów i filmów.
 
@@ -23,6 +24,12 @@ Wiesz, że strona ma wyglądać lepiej, ale nie wiesz, jak to nazwać? Tu znajdz
 Każdy kadr to działający kod, a nie obrazek.
 
 ![Galeria własnych przykładów](zrzuty-readme/przyklady.jpg)
+
+### AI slop: przed i po
+
+Numery pokazują miejsca, po których to widać. Firmy są wymyślone, a złe wersje zrobiliśmy celowo.
+
+![Ta sama strona przed poprawką i po niej](zrzuty-readme/slop.jpg)
 
 ### Palety, które widać na stronie
 
@@ -85,11 +92,12 @@ Po zmianie treści uruchom `python3 build.py`. Format haseł opisuje [JAK-PISAC-
 ## Czego jeszcze brakuje
 
 - Filmy są opisane na podstawie tytułów.
-- 25 haseł opiera się na wiedzy ogólnej i nie ma źródeł.
-- Style historyczne, takie jak art déco czy secesja, nie mają jeszcze prawdziwych przykładów.
+- 26 haseł opiera się na wiedzy ogólnej i nie ma źródeł.
+- Część stylów historycznych, na przykład art déco i risografia, nie ma jeszcze prawdziwych przykładów.
 
 ## Źródła danych
 
+- Dzieła w przykładach stylów historycznych: zbiory The Met, domena publiczna.
 - Kombinacje Sanzo Wady: [mattdesl/dictionary-of-colour-combinations](https://github.com/mattdesl/dictionary-of-colour-combinations), licencja MIT.
 - Kolory marek: [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), licencja MIT. To analiza społeczności, a nie oficjalne księgi marek.
 - Marki w naszych przykładach są wymyślone. Nazwy prawdziwych firm należą do ich właścicieli.
