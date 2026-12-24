@@ -1,0 +1,17 @@
+// Całe strony: praw/c-<nazwa>.jpg, szerokość 720, najwyżej 7 ekranów. Użycie: node narzedzia/cale.mjs [nazwy]
+
+import {chromium} from 'playwright';
+import fs from 'fs';fs.mkdirSync('praw',{recursive:true});
+const S={graza:'https://www.graza.co/',fishwife:'https://eatfishwife.com/',flybyjing:'https://flybyjing.com/',olipop:'https://drinkolipop.com/',liquiddeath:'https://liquiddeath.com/',airpods:'https://www.apple.com/airpods-pro/',gumroad:'https://gumroad.com/',duolingo:'https://www.duolingo.com/',wise:'https://wise.com/',stripe:'https://stripe.com/',linear:'https://linear.app/',notion:'https://www.notion.com/',raycast:'https://www.raycast.com/',cal:'https://cal.com/',astro:'https://astro.build/',hey:'https://www.hey.com/',cyberpunk:'https://www.cyberpunk.net/',stardew:'https://www.stardewvalley.net/',opxy:'https://teenage.engineering/products/op-xy',things:'https://culturedcode.com/things/',sandbar:'https://www.sandbar.com/',mudita:'https://mudita.com/',yope:'https://yope.me/',locomotive:'https://locomotive.ca/en',nothing:'https://nothing.tech/',tailwind:'https://tailwindcss.com/'};
+const M={stripe:'https://stripe.com/',linear:'https://linear.app/',gumroad:'https://gumroad.com/',apple:'https://www.apple.com/',graza:'https://www.graza.co/',raycast:'https://www.raycast.com/',vercel:'https://vercel.com/',fishwife:'https://eatfishwife.com/',teenage:'https://teenage.engineering/products'};
+const tyl=process.argv[2]?.split(',');const Q=[...Object.entries(S).map(x=>['c',...x]),...Object.entries(M).map(x=>['mm',...x])].filter(x=>!tyl||tyl.includes(x[0]+'-'+x[1]));
+const px=process.env.HTTPS_PROXY||process.env.https_proxy;
+const b=await chromium.launch({args:['--no-sandbox'],...(px?{proxy:{server:px}}:{})});
+const odm=async p=>{for(const t of [/^decline( all)?$/i,/^reject( all)?/i,/stay here/i,/stay on/i]){const x=p.getByRole('button',{name:t}).or(p.getByRole('link',{name:t})).first();if(await x.isVisible().catch(()=>0)){await x.click({timeout:3000}).catch(()=>{});await p.waitForTimeout(600)}}};
+await Promise.all([0,1,2,3].map(async()=>{let q;while(q=Q.shift()){const [k,n,u]=q,m=k=='mm',p=await b.newPage(m?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2,locale:'en-US'}:{viewport:{width:1280,height:800},locale:'en-US'});
+try{await Promise.race([(async()=>{await p.goto(u,{waitUntil:'domcontentloaded',timeout:30000});await p.waitForTimeout(4500);await odm(p);
+if(m){const h=p.locator('header button:visible, nav button:visible, header summary:visible, [aria-label*="menu" i]:visible');const o=p.locator('[aria-label*="menu" i]:visible,[aria-controls*="menu" i]:visible,button:has-text("Menu"):visible').first();await(await o.count()?o:h.last()).click({timeout:4000});await p.waitForTimeout(1500);await p.screenshot({path:`praw/mm-${n}.jpg`,type:'jpeg',quality:82});return}
+if(n=='yope'){await p.keyboard.press('Escape');await p.mouse.click(8,400)}
+for(let y=0;y<7;y++){await p.mouse.wheel(0,800);await p.waitForTimeout(900)}
+await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await p.waitForTimeout(1200);
+const w=await p.evaluate(()=>document.documentElement.scrollHeight);await p.screenshot({path:`praw/c-${n}.jpg`,type:'jpeg',quality:82,fullPage:true,clip:{x:0,y:0,width:1280,height:Math.min(w,5600)}});console.log(n,w)})(),new Promise((_,x)=>setTimeout(()=>x(Error('za długo')),70000))])}catch(e){console.log('BŁĄD',k,n,e.message.split('\n')[0])}await p.close().catch(()=>{})}}));await b.close();

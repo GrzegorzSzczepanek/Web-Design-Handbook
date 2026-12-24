@@ -1,0 +1,1878 @@
+{
+"cale": [
+{
+"img": "graza",
+"st": "Graza",
+"u": "https://www.graza.co/",
+"op": "Jeden mocny kolor (limonka), wielki logotyp w środku strony i rysowane oliwki zamiast zdjęć w tle.",
+"h": 2800
+},
+{
+"img": "fishwife",
+"st": "Fishwife",
+"u": "https://eatfishwife.com/",
+"op": "Sklep z rybami w puszkach. Czerwone wejście, potem spokojny krem i ilustracje z opakowań w każdej sekcji.",
+"h": 2800
+},
+{
+"img": "olipop",
+"st": "Olipop",
+"u": "https://drinkolipop.com/",
+"op": "Każda sekcja ma inny kolor smaku, a puszki są jedynym powtarzalnym motywem.",
+"h": 2800
+},
+{
+"img": "flybyjing",
+"st": "Fly By Jing",
+"u": "https://flybyjing.com/",
+"op": "Ciemna czerwień i żółć z opakowań na całej stronie. Cały sklep jest na jednym ekranie w dół.",
+"h": 2722
+},
+{
+"img": "liquiddeath",
+"st": "Liquid Death",
+"u": "https://liquiddeath.com/",
+"op": "Woda sprzedawana jak metalowy zespół. Trzy produkty, żart i nic więcej.",
+"h": 1897
+},
+{
+"img": "airpods",
+"st": "Apple, AirPods Pro",
+"u": "https://www.apple.com/airpods-pro/",
+"op": "Jedna myśl na ekran i dużo pustego miejsca. Obraz tłumaczy funkcję, tekst tylko ją nazywa.",
+"h": 2800
+},
+{
+"img": "opxy",
+"st": "Teenage Engineering, OP-XY",
+"u": "https://teenage.engineering/products/op-xy",
+"op": "Prawie sama fotografia na czerni i krótkie linijki. Produkt odsłania się powoli.",
+"h": 2800
+},
+{
+"img": "wise",
+"st": "Wise",
+"u": "https://wise.com/",
+"op": "Kalkulator jest głównym bohaterem. Najpierw widzisz kwotę, dopiero potem obietnice.",
+"h": 2800
+},
+{
+"img": "duolingo",
+"st": "Duolingo",
+"u": "https://www.duolingo.com/",
+"op": "Postacie prowadzą przez stronę, a układ zmienia stronę z każdą sekcją.",
+"h": 2800
+},
+{
+"img": "cyberpunk",
+"st": "Cyberpunk 2077",
+"u": "https://www.cyberpunk.net/",
+"op": "Żółć i czerń, ścięte rogi i poszarpane krawędzie między sekcjami. Strona wygląda jak interfejs z gry.",
+"h": 1623
+},
+{
+"img": "stardew",
+"st": "Stardew Valley",
+"u": "https://www.stardewvalley.net/",
+"op": "Tło przechodzi od nocnego nieba do ziemi, a dopiero potem jest opis gry.",
+"h": 1515
+},
+{
+"img": "things",
+"st": "Things",
+"u": "https://culturedcode.com/things/",
+"op": "Dużo bieli i jeden niebieski. Zrzuty aplikacji są duże i ułożone jak przedmioty na stole.",
+"h": 2800
+},
+{
+"img": "hey",
+"st": "HEY",
+"u": "https://www.hey.com/",
+"op": "Obietnica, opinie zaraz pod nią i dalej jedna funkcja na sekcję, każda ze zrzutem.",
+"h": 2800
+},
+{
+"img": "stripe",
+"st": "Stripe",
+"u": "https://stripe.com/",
+"op": "Gradient na wejściu, bento z fragmentami produktu, ciemna sekcja z liczbami jako zmiana tempa.",
+"h": 2800
+},
+{
+"img": "notion",
+"st": "Notion",
+"u": "https://www.notion.com/",
+"op": "Krótka strona. Ruchomy pokaz produktu robi robotę zamiast długich opisów.",
+"h": 2553
+},
+{
+"img": "mudita",
+"st": "Mudita",
+"u": "https://mudita.com/",
+"op": "Spokojny rytm: zdjęcie i tekst na przemian, zawsze z tą samą ilością powietrza.",
+"h": 2800
+},
+{
+"img": "cal",
+"st": "Cal.com",
+"u": "https://cal.com/",
+"op": "Obrazki wstawione w środek nagłówka, a pod spodem działający kalendarz.",
+"h": 2800
+},
+{
+"img": "astro",
+"st": "Astro",
+"u": "https://astro.build/",
+"op": "Ciemna strona narzędzia: obietnica, wykres porównawczy, kod i galeria motywów.",
+"h": 2800
+},
+{
+"img": "tailwind",
+"st": "Tailwind CSS",
+"u": "https://tailwindcss.com/",
+"op": "Produkt pokazany na sobie samym: siatka linii, kod i efekt obok siebie.",
+"h": 2800
+},
+{
+"img": "raycast",
+"st": "Raycast",
+"u": "https://www.raycast.com/",
+"op": "Jeden czerwony obiekt w hero, potem aplikacja pokazana skrót po skrócie.",
+"h": 2800
+}
+],
+"kadry": [
+{
+"img": "graza-1",
+"h": [
+"para-z-krojem-maszynowym-mono-w-roli-danych",
+"hero-jak-plakat-z-jednym-obiektem",
+"proporcje-dominacji-koloru",
+"efekt-odroznienia"
+],
+"st": "Graza",
+"u": "https://www.graza.co/",
+"op": "Jedna limonkowa płaszczyzna i trzy butelki. Reszta strony jest kremowa, więc ten blok krzyczy sam."
+},
+{
+"img": "h-graza",
+"h": [
+"hero-ze-zdjeciem-na-pelny-ekran",
+"hero-z-filmem-lub-klatkami"
+],
+"st": "Graza",
+"u": "https://www.graza.co/",
+"op": "Film z kuchni na cały ekran, tekst w dolnym rogu, jeden przycisk na dole."
+},
+{
+"img": "h-graza2",
+"h": [
+"organiczny-i-naturalny",
+"biel-jako-narzedzie",
+"asymetria-i-rownowaga"
+],
+"st": "Graza",
+"u": "https://www.graza.co/",
+"op": "Tekst rozbity na dwie przesunięte linie i rysunek oliwki. Reszta jest pusta."
+},
+{
+"img": "h-fishwife",
+"h": [
+"hero-jak-plakat-z-jednym-obiektem",
+"maksymalizm-i-dopaminowe-kolory",
+"gorny-pasek-nawigacji"
+],
+"st": "Fishwife",
+"u": "https://eatfishwife.com/",
+"op": "Karta z tekstem leży na zdjęciu, a kolory biorą się z puszek."
+},
+{
+"img": "fishwife-3",
+"h": [
+"porownanie"
+],
+"st": "Fishwife",
+"u": "https://eatfishwife.com/",
+"op": "Tabela porównawcza z humorem: puszka ryb kontra wino, świece i karty podarunkowe."
+},
+{
+"img": "fishwife-1",
+"h": [
+"karty"
+],
+"st": "Fishwife",
+"u": "https://eatfishwife.com/",
+"op": "Zdjęcie, krótka nazwa, jedno zdanie. Kolor tła robi za kategorię."
+},
+{
+"img": "flybyjing-0",
+"h": [
+"maksymalizm-i-dopaminowe-kolory",
+"hero-podzielony"
+],
+"st": "Fly By Jing",
+"u": "https://flybyjing.com/",
+"op": "Tekst po lewej, produkt po prawej, wszystko w kolorach chili."
+},
+{
+"img": "flybyjing-2",
+"h": [
+"wyszukiwanie-i-filtry",
+"bliskosc-i-wspolny-obszar"
+],
+"st": "Fly By Jing",
+"u": "https://flybyjing.com/",
+"op": "Filtry ceny i odbiorcy jako pigułki, zaraz nad produktami."
+},
+{
+"img": "flybyjing-3",
+"h": [
+"hero-jako-katalog",
+"listy-i-tabele-danych",
+"karty"
+],
+"st": "Fly By Jing",
+"u": "https://flybyjing.com/",
+"op": "Cena i przycisk są w tym samym miejscu na każdej karcie."
+},
+{
+"img": "olipop-0",
+"h": [
+"hero-podzielony"
+],
+"st": "Olipop",
+"u": "https://drinkolipop.com/",
+"op": "Połowa kolor i tekst, połowa zdjęcie. Tu zdjęcie jeszcze się wczytuje."
+},
+{
+"img": "olipop-1",
+"h": [
+"hero-jako-katalog",
+"plynacy-pas"
+],
+"st": "Olipop",
+"u": "https://drinkolipop.com/",
+"op": "Smaki przewijane w bok, z zakładkami nad półką."
+},
+{
+"img": "olipop-2",
+"h": [
+"ilustrowana-scena",
+"maksymalizm-i-dopaminowe-kolory",
+"hero-jak-plakat-z-jednym-obiektem"
+],
+"st": "Olipop",
+"u": "https://drinkolipop.com/",
+"op": "Pięć puszek na lodowym tle. Kolory są różne, a kształt ten sam."
+},
+{
+"img": "liquiddeath-0",
+"h": [
+"hero-jak-plakat-z-jednym-obiektem",
+"maksymalizm-i-dopaminowe-kolory"
+],
+"st": "Liquid Death",
+"u": "https://liquiddeath.com/",
+"op": "Dwie puszki, cztery słowa i kolor, którego nie da się przeoczyć."
+},
+{
+"img": "liquiddeath-2",
+"h": [
+"sekcja-problemu"
+],
+"st": "Liquid Death",
+"u": "https://liquiddeath.com/",
+"op": "Problem jako obraz: ściana plastiku i trzy krótkie zdania na niej."
+},
+{
+"img": "liquiddeath-3",
+"h": [
+"stopka-jako-scena",
+"finalne-wezwanie-do-dzialania"
+],
+"st": "Liquid Death",
+"u": "https://liquiddeath.com/",
+"op": "Przed stopką dwa duże kafle z następnym krokiem. Nagłówek kontaktu dalej żartuje."
+},
+{
+"img": "h-oatly",
+"h": [
+"brutalizm-surowy",
+"neo-brutalizm",
+"zin-i-kolaz"
+],
+"st": "Oatly",
+"u": "https://www.oatly.com/",
+"op": "Cienkie czarne ramki, maszynowe pismo i układ jak pulpit z oknami. Zdjęcia się u mnie nie wczytały, ale szkielet dobrze widać."
+},
+{
+"img": "h-nothing",
+"h": [
+"hero-ze-zdjeciem-na-pelny-ekran",
+"luksus-i-moda",
+"y2k-i-chrom"
+],
+"st": "Nothing",
+"u": "https://nothing.tech/",
+"op": "Zbliżenie sprzętu na cały ekran, nagłówek cienkim szeryfem."
+},
+{
+"img": "h-yope",
+"h": [
+"hero-ze-zdjeciem-na-pelny-ekran",
+"luksus-i-moda"
+],
+"st": "Yope",
+"u": "https://yope.me/",
+"op": "Polska marka kosmetyków: ciemne tło, rząd butelek i duży tekst obok."
+},
+{
+"img": "sandbar-0",
+"h": [
+"hero-z-filmem-lub-klatkami",
+"minimalizm-z-duza-biela",
+"neutralne-z-odcieniem"
+],
+"st": "Sandbar",
+"u": "https://www.sandbar.com/",
+"op": "Rozmyte ujęcie, dwa słowa i zdanie. Szarość jest ciepła, a nie czysta."
+},
+{
+"img": "sandbar-1",
+"h": [
+"pasek-zaufania-logo-i-liczby"
+],
+"st": "Sandbar",
+"u": "https://www.sandbar.com/",
+"op": "Pięć logo prasy w jednym kolorze, bez ramek, z dużym odstępem."
+},
+{
+"img": "sandbar-3",
+"h": [
+"biel-jako-narzedzie",
+"skala-modularna"
+],
+"st": "Sandbar",
+"u": "https://www.sandbar.com/",
+"op": "Jedno zdanie rozbite na trzy linie na całym ekranie."
+},
+{
+"img": "mudita-2",
+"h": [
+"funkcje-naprzemienne-i-w-zakladkach",
+"siatka-i-kolumny"
+],
+"st": "Mudita",
+"u": "https://mudita.com/",
+"op": "Tekst i zdjęcie zamieniają się stronami w kolejnych sekcjach."
+},
+{
+"img": "mudita-0",
+"h": [
+"hero-ze-zdjeciem-na-pelny-ekran",
+"japonski-minimalizm"
+],
+"st": "Mudita",
+"u": "https://mudita.com/",
+"op": "Zdjęcie sytuacji zamiast samego produktu, tekst dopiero pod nim."
+},
+{
+"img": "apple-0",
+"h": [
+"minimalizm-z-duza-biela",
+"hero-jak-plakat-z-jednym-obiektem",
+"obrazy-i-kadrowanie"
+],
+"st": "Apple, AirPods Pro",
+"u": "https://www.apple.com/airpods-pro/",
+"op": "Słuchawka w środku kręgów pokazuje, że wycisza. Cena i zakup w rogu."
+},
+{
+"img": "apple-1",
+"h": [
+"karty",
+"przyklejone-elementy"
+],
+"st": "Apple, AirPods Pro",
+"u": "https://www.apple.com/airpods-pro/",
+"op": "Karuzela ważnych punktów, a pasek z zakupem zostaje na górze."
+},
+{
+"img": "apple-3",
+"h": [
+"hero-przypiety-do-przewijania",
+"porcjowanie-i-pamiec-robocza"
+],
+"st": "Apple, AirPods Pro",
+"u": "https://www.apple.com/airpods-pro/",
+"op": "Funkcje są na liście, a obraz zmienia się po kliknięciu."
+},
+{
+"img": "applehome-1",
+"h": [
+"hero-wysrodkowany-z-produktem",
+"prawo-hicka-i-nadmiar-wyboru"
+],
+"st": "Apple",
+"u": "https://www.apple.com/",
+"op": "Nazwa, jedno zdanie, dwa przyciski, produkt. Ten sam schemat w każdym bloku."
+},
+{
+"img": "applehome-2",
+"h": [
+"bento",
+"uklad-bez-breakpointow"
+],
+"st": "Apple",
+"u": "https://www.apple.com/",
+"op": "Duży kafel i mniejsze pod nim, wszystkie z tym samym układem tekstu."
+},
+{
+"img": "wise-0",
+"h": [
+"styl-szwajcarski",
+"para-plakatowa-ciezki-display-i-neutralny-tekst",
+"hero-z-samej-typografii",
+"kontrast-tekstu-i-elementow"
+],
+"st": "Wise",
+"u": "https://wise.com/",
+"op": "Ciężki, ściśnięty nagłówek w ciemnej zieleni na jasnej. Dwa kolory wystarczają."
+},
+{
+"img": "e-wise-kalk",
+"h": [
+"hero-z-kalkulatorem-lub-formularzem",
+"dobre-wartosci-domyslne",
+"prawo-teslera",
+"liczby-w-tabelach-i-cenach"
+],
+"st": "Wise",
+"u": "https://wise.com/",
+"op": "Kalkulator ma już wpisaną kwotę i od razu pokazuje wynik oraz opłatę."
+},
+{
+"img": "wise-3",
+"h": [
+"porownanie",
+"rozbrajanie-obiekcji",
+"liczby-w-tabelach-i-cenach"
+],
+"st": "Wise",
+"u": "https://wise.com/",
+"op": "Ta sama kwota u Wise i w banku, obok siebie. Obiekcja o cenie znika."
+},
+{
+"img": "wisepl-0",
+"h": [
+"proporcje-dominacji-koloru",
+"jedna-obietnica"
+],
+"st": "Wise, opłaty",
+"u": "https://wise.com/pl/pricing/",
+"op": "Strona o opłatach mówi jedno: jesteśmy zbudowani, żeby było taniej."
+},
+{
+"img": "mailchimp-0",
+"h": [
+"rozbrajanie-obiekcji",
+"opinie-klientow",
+"tekst-na-przycisku"
+],
+"st": "Mailchimp",
+"u": "https://mailchimp.com/",
+"op": "Okres próbny w przycisku, a oceny zaraz pod nim."
+},
+{
+"img": "mailchimpcena-1",
+"h": [
+"cennik-na-stronie",
+"ekran-cennika-i-koszyka"
+],
+"st": "Mailchimp, cennik",
+"u": "https://mailchimp.com/pricing/marketing/",
+"op": "Poleca jeden plan żółtym przyciskiem i etykietą, a pod spodem jest porównanie."
+},
+{
+"img": "duolingo-0",
+"h": [
+"hero-podzielony",
+"glina",
+"para-miekka-zaokraglony-i-przyjazny",
+"ilustrowana-scena"
+],
+"st": "Duolingo",
+"u": "https://www.duolingo.com/",
+"op": "Grupa postaci po lewej, jedno zdanie i dwa przyciski po prawej."
+},
+{
+"img": "duolingo-1",
+"h": [
+"jedna-obietnica",
+"para-miekka-zaokraglony-i-przyjazny"
+],
+"st": "Duolingo",
+"u": "https://www.duolingo.com/",
+"op": "Trzy słowa zamiast akapitu, a zaokrąglony krój pasuje do postaci."
+},
+{
+"img": "duolingo-2",
+"h": [
+"hero-z-ilustrowana-scena",
+"funkcje-naprzemienne-i-w-zakladkach"
+],
+"st": "Duolingo",
+"u": "https://www.duolingo.com/",
+"op": "Ilustracja tłumaczy funkcję, a nie tylko zdobi."
+},
+{
+"img": "e-duolingo-start",
+"h": [
+"niedokonczone-zadanie-i-bliskosc-celu",
+"pierwsze-uruchomienie",
+"kreator-krok-po-kroku",
+"mniej-pol",
+"prawo-fittsa"
+],
+"st": "Duolingo",
+"u": "https://www.duolingo.com/register",
+"op": "Najpierw wybierasz język dużym kaflem. O konto pyta dopiero później."
+},
+{
+"img": "teenage-0",
+"h": [
+"katalog-techniczny",
+"zestaw-ikon",
+"rysunek-techniczny"
+],
+"st": "Teenage Engineering",
+"u": "https://teenage.engineering/products",
+"op": "Własne piktogramy w menu, produkt na czerni jak eksponat."
+},
+{
+"img": "teenage-2",
+"h": [
+"luksus-i-moda",
+"ciemny-motyw"
+],
+"st": "Teenage Engineering",
+"u": "https://teenage.engineering/products",
+"op": "Światło rysuje tylko krawędzie sprzętu."
+},
+{
+"img": "teenageop-1",
+"h": [
+"hero-z-filmem-lub-klatkami",
+"obrazy-i-kadrowanie",
+"odslanianie-ksztaltem"
+],
+"st": "Teenage Engineering, OP-XY",
+"u": "https://teenage.engineering/products/op-xy",
+"op": "Ręka wysuwa pudełko i od razu znasz wielkość produktu."
+},
+{
+"img": "teenageop-3",
+"h": [
+"obrazy-i-kadrowanie",
+"skeuomorfizm"
+],
+"st": "Teenage Engineering, OP-XY",
+"u": "https://teenage.engineering/products/op-xy",
+"op": "Makro klawiszy: prawdziwy materiał zamiast udawanego."
+},
+{
+"img": "t-op1",
+"h": [
+"skeuomorfizm",
+"hero-jak-plakat-z-jednym-obiektem",
+"styl-szwajcarski"
+],
+"st": "Teenage Engineering, OP-1",
+"u": "https://teenage.engineering/products/op-1",
+"op": "Syntezator, z którego interfejsy biorą swoje pokrętła i klawisze."
+},
+{
+"img": "t-po",
+"h": [
+"katalog-techniczny",
+"hero-jako-katalog",
+"gestosc-informacji"
+],
+"st": "Teenage Engineering, sklep",
+"u": "https://teenage.engineering/store",
+"op": "Sklep jak katalog części: numer, nazwa, cena i małe zdjęcie."
+},
+{
+"img": "t-podpis",
+"h": [
+"editorial-magazynowy",
+"przelamanie-siatki"
+],
+"st": "Teenage Engineering, projekty",
+"u": "https://teenage.engineering/designs",
+"op": "Zdjęcie wychodzi poza kadr, a tekstu prawie nie ma."
+},
+{
+"img": "gumroad-0",
+"h": [
+"przyciski-i-ich-stany",
+"neo-brutalizm",
+"hero-wysrodkowany-z-produktem",
+"memphis"
+],
+"st": "Gumroad",
+"u": "https://gumroad.com/",
+"op": "Różowe monety latają wokół nagłówka, a przyciski są czarne i płaskie."
+},
+{
+"img": "gumroad-1",
+"h": [
+"neo-brutalizm",
+"funkcje-jako-bento"
+],
+"st": "Gumroad",
+"u": "https://gumroad.com/",
+"op": "Czarne obrysy, płaskie kolory i kafle różnej wielkości."
+},
+{
+"img": "gumroad-2",
+"h": [
+"ilustrowana-scena",
+"sekcja-problemu",
+"memphis"
+],
+"st": "Gumroad",
+"u": "https://gumroad.com/",
+"op": "„Zamiast budować firmę” i „zacznij sprzedawać”: problem i wyjście w dwóch rysunkach."
+},
+{
+"img": "gumroad-3",
+"h": [
+"jak-to-dziala-w-krokach",
+"narracja-problem-i-historia"
+],
+"st": "Gumroad",
+"u": "https://gumroad.com/",
+"op": "Kroki ułożone w pętlę, bo proces się powtarza."
+},
+{
+"img": "g-pricing",
+"h": [
+"cennik-na-stronie",
+"neo-brutalizm",
+"hero-z-samej-typografii",
+"para-jednorodna-jedna-rodzina-zmienna"
+],
+"st": "Gumroad, cennik",
+"u": "https://gumroad.com/pricing",
+"op": "Cennik ma własne hero: trzy słowa na żółtym i monety."
+},
+{
+"img": "g-features",
+"h": [
+"jak-to-dziala-w-krokach",
+"neo-brutalizm",
+"plynacy-pas"
+],
+"st": "Gumroad, funkcje",
+"u": "https://gumroad.com/features",
+"op": "Kroki idą w poprzek strony jako pas ze strzałkami."
+},
+{
+"img": "g-discover",
+"h": [
+"wyszukiwanie-i-filtry",
+"plakietki-i-statusy",
+"szkielety-i-wskazniki-ladowania"
+],
+"st": "Gumroad, katalog",
+"u": "https://gumroad.com/discover",
+"op": "Cena na metce, kategorie nad wynikami, wzór w miejscu wczytujących się okładek."
+},
+{
+"img": "404-gumroad",
+"h": [
+"strona-404-i-ekran-bledu"
+],
+"st": "Gumroad, strona 404",
+"u": "https://gumroad.com/l/nie-ma-tego-xx",
+"op": "Postać z latarką szuka strony. Jeden link powrotny."
+},
+{
+"img": "404-graza",
+"h": [
+"regula-szczytu-i-konca",
+"strona-404-i-ekran-bledu",
+"efekt-odroznienia"
+],
+"st": "Graza, strona 404",
+"u": "https://www.graza.co/nie-ma",
+"op": "Butelka wywija kozła na limonkowym tle i całość dalej wygląda jak marka."
+},
+{
+"img": "404-duolingo",
+"h": [
+"strona-404-i-ekran-bledu",
+"komunikaty-bledow-ktore-pomagaja"
+],
+"st": "Duolingo, strona 404",
+"u": "https://www.duolingo.com/nie-ma-tego",
+"op": "Smutna sowa i krótkie wyjaśnienie."
+},
+{
+"img": "404-astro",
+"h": [
+"strona-404-i-ekran-bledu"
+],
+"st": "Astro, strona 404",
+"u": "https://astro.build/nie-ma-tego",
+"op": "Domek na balonach i żart. Poniżej link do strony głównej."
+},
+{
+"img": "404-stripe",
+"h": [
+"strona-404-i-ekran-bledu",
+"komunikaty-bledow-ktore-pomagaja"
+],
+"st": "Stripe, strona 404",
+"u": "https://stripe.com/nie-ma",
+"op": "Zamiast żartu sześć miejsc, do których pewnie ktoś chciał trafić."
+},
+{
+"img": "404-mailchimp",
+"h": [
+"komunikaty-bledow-ktore-pomagaja",
+"teksty-w-interfejsie"
+],
+"st": "Mailchimp, strona 404",
+"u": "https://mailchimp.com/nie-ma-tego/",
+"op": "Przeprasza po ludzku i proponuje konkretne linki."
+},
+{
+"img": "h-posthog",
+"h": [
+"stary-system-operacyjny",
+"hero-z-zywym-produktem"
+],
+"st": "PostHog",
+"u": "https://posthog.com/",
+"op": "Strona udaje pulpit: ikony po bokach, okno z treścią i pasek na górze."
+},
+{
+"img": "h-poolsuite",
+"h": [
+"y2k-i-chrom",
+"stary-system-operacyjny",
+"vaporwave-i-synthwave"
+],
+"st": "Poolsuite",
+"u": "https://poolsuite.net/",
+"op": "Okienko instalatora ze starego komputera jako ekran wczytywania."
+},
+{
+"img": "stardew-0",
+"h": [
+"pixel-art-i-8-bitow",
+"ilustrowana-scena",
+"hero-z-ilustrowana-scena"
+],
+"st": "Stardew Valley",
+"u": "https://www.stardewvalley.net/",
+"op": "Nocne niebo i logo z pikseli. Pierwszy ekran to scena z gry."
+},
+{
+"img": "stardew-1",
+"h": [
+"pixel-art-i-8-bitow",
+"obrazy-i-kadrowanie"
+],
+"st": "Stardew Valley",
+"u": "https://www.stardewvalley.net/",
+"op": "Grafika z gry kończy się równo z tłem sekcji."
+},
+{
+"img": "cyberpunk-0",
+"h": [
+"cyberpunk-i-hud",
+"maksymalizm-i-dopaminowe-kolory",
+"hero-podzielony"
+],
+"st": "Cyberpunk 2077",
+"u": "https://www.cyberpunk.net/",
+"op": "Żółte tło, postacie wycięte po prawej i ścięte rogi przycisków."
+},
+{
+"img": "cyberpunk-1",
+"h": [
+"cyberpunk-i-hud",
+"przelamanie-siatki",
+"gestosc-informacji"
+],
+"st": "Cyberpunk 2077",
+"u": "https://www.cyberpunk.net/",
+"op": "Cienkie ramki, małe podpisy techniczne i poszarpana krawędź między sekcjami."
+},
+{
+"img": "cyberpunk-2",
+"h": [
+"karty",
+"cyberpunk-i-hud"
+],
+"st": "Cyberpunk 2077",
+"u": "https://www.cyberpunk.net/",
+"op": "Cztery okładki obok siebie, każda z tym samym przyciskiem."
+},
+{
+"img": "nendo-0",
+"h": [
+"japonski-minimalizm",
+"biel-jako-narzedzie",
+"rysunek-techniczny"
+],
+"st": "Nendo",
+"u": "https://www.nendo.jp/en/",
+"op": "Pracownia projektowa z Tokio: rysunek kreską, zdjęcie i dużo pustego miejsca."
+},
+{
+"img": "nendo-1",
+"h": [
+"japonski-minimalizm",
+"asymetria-i-rownowaga",
+"siatka-i-kolumny"
+],
+"st": "Nendo",
+"u": "https://www.nendo.jp/en/",
+"op": "Prace mają różną wielkość i odstępy, a mimo to trzymają jedną siatkę."
+},
+{
+"img": "things-0",
+"h": [
+"spokojna-aplikacja",
+"minimalizm-z-duza-biela",
+"hero-wysrodkowany-z-produktem"
+],
+"st": "Things",
+"u": "https://culturedcode.com/things/",
+"op": "Ikona, nazwa i jeden akapit. Kolor ma tylko aplikacja."
+},
+{
+"img": "things-2",
+"h": [
+"spokojna-aplikacja",
+"panel-boczny-aplikacji",
+"hierarchia-przez-grubosc-i-kolor"
+],
+"st": "Things",
+"u": "https://culturedcode.com/things/",
+"op": "Listy po lewej, zadanie po prawej, bez linii i ramek."
+},
+{
+"img": "pudding-0",
+"h": [
+"gazeta-codzienna",
+"editorial-magazynowy",
+"siatka-css"
+],
+"st": "The Pudding",
+"u": "https://pudding.cool/",
+"op": "Numerowane wydania, data i okładka w ramce. Czyta się to jak pismo."
+},
+{
+"img": "pudding-1",
+"h": [
+"karty",
+"editorial-magazynowy"
+],
+"st": "The Pudding",
+"u": "https://pudding.cool/",
+"op": "Kolor okładki rozróżnia tematy, a krój tytułów jest zawsze ten sam."
+},
+{
+"img": "locomotive-0",
+"h": [
+"hero-ze-zdjeciem-na-pelny-ekran",
+"przelamanie-siatki",
+"luksus-i-moda"
+],
+"st": "Locomotive",
+"u": "https://locomotive.ca/en",
+"op": "Czerwony portret na cały ekran i nazwa złożona z dwóch krojów."
+},
+{
+"img": "locomotive-2",
+"h": [
+"wybor-kroju",
+"hero-z-samej-typografii",
+"editorial-magazynowy",
+"ksiazkowa-elegancja",
+"listy-i-tabele-danych",
+"najechanie-na-karte"
+],
+"st": "Locomotive",
+"u": "https://locomotive.ca/en",
+"op": "Nazwy klientów jako wielka lista. Typografia zastępuje miniatury."
+},
+{
+"img": "locomotive-3",
+"h": [
+"para-wydawnicza-szeryf-i-czytelny-grotesk",
+"skala-modularna",
+"editorial-magazynowy"
+],
+"st": "Locomotive",
+"u": "https://locomotive.ca/en",
+"op": "Akapit w rozmiarze nagłówka i drobny tekst obok."
+},
+{
+"img": "s37-0",
+"h": [
+"hero-z-samej-typografii",
+"pelnoekranowe-menu-typograficzne",
+"notka-od-zalozyciela",
+"styl-szwajcarski"
+],
+"st": "37signals",
+"u": "https://37signals.com/",
+"op": "Strona główna to 37 numerowanych zdań na niebieskim. Nic więcej nie trzeba."
+},
+{
+"img": "hey-0",
+"h": [
+"para-plakatowa-ciezki-display-i-neutralny-tekst",
+"plywajaca-wyspa",
+"sekcja-problemu"
+],
+"st": "HEY",
+"u": "https://www.hey.com/",
+"op": "„W końcu naprawiliśmy pocztę”: problem i obietnica w jednym zdaniu, menu w pływającej pigułce."
+},
+{
+"img": "hey-2",
+"h": [
+"opinie-klientow"
+],
+"st": "HEY",
+"u": "https://www.hey.com/",
+"op": "Prawdziwe wpisy klientów z nazwiskiem, w lekko przesuniętej siatce."
+},
+{
+"img": "hey-3",
+"h": [
+"funkcje-naprzemienne-i-w-zakladkach",
+"hero-z-zywym-produktem"
+],
+"st": "HEY",
+"u": "https://www.hey.com/",
+"op": "Jedna funkcja i duży zrzut z prawdziwą treścią."
+},
+{
+"img": "stripecena-0",
+"h": [
+"cennik-na-stronie",
+"para-jednorodna-jedna-rodzina-zmienna"
+],
+"st": "Stripe, cennik",
+"u": "https://stripe.com/pricing",
+"op": "Cena za transakcję, a nie za plan. Kolorowy pasek z boku rozróżnia produkty."
+},
+{
+"img": "linearcena-0",
+"h": [
+"cennik-na-stronie",
+"ciemny-motyw",
+"ekran-cennika-i-koszyka"
+],
+"st": "Linear, cennik",
+"u": "https://linear.app/pricing",
+"op": "Cztery kolumny bez kart. Wyróżniony jest tylko jeden przycisk."
+},
+{
+"img": "linearcena-2",
+"h": [
+"porownanie",
+"listy-i-tabele-danych",
+"przyklejone-elementy"
+],
+"st": "Linear, cennik",
+"u": "https://linear.app/pricing",
+"op": "Nazwy planów zostają nad tabelą, gdy przewijasz."
+},
+{
+"img": "raycastcena-0",
+"h": [
+"cennik-na-stronie",
+"kontrolki-wyboru",
+"ciemny-motyw"
+],
+"st": "Raycast, cennik",
+"u": "https://www.raycast.com/pricing",
+"op": "Przełącznik miesięcznie i rocznie nad planami, a środkowa karta jest jaśniejsza."
+},
+{
+"img": "notioncena-0",
+"h": [
+"cennik-na-stronie",
+"plakietki-i-statusy",
+"prawo-hicka-i-nadmiar-wyboru"
+],
+"st": "Notion, cennik",
+"u": "https://www.notion.com/pricing",
+"op": "Plany pogrupowane po dwa, więc wybierasz najpierw, dla kogo to jest."
+},
+{
+"img": "notioncena-2",
+"h": [
+"porownanie",
+"przyklejone-elementy",
+"liczby-w-tabelach-i-cenach"
+],
+"st": "Notion, cennik",
+"u": "https://www.notion.com/pricing",
+"op": "Długa tabela, w której nagłówek z ceną i przyciskiem jest zawsze widoczny."
+},
+{
+"img": "cal-0",
+"h": [
+"hero-wysrodkowany-z-produktem",
+"przelamanie-siatki",
+"plywajaca-wyspa"
+],
+"st": "Cal.com",
+"u": "https://cal.com/",
+"op": "Zdjęcie i zegar wstawione w środek zdania."
+},
+{
+"img": "cal-1",
+"h": [
+"hero-z-zywym-produktem",
+"wybor-daty-i-terminu",
+"pasek-zaufania-logo-i-liczby"
+],
+"st": "Cal.com",
+"u": "https://cal.com/",
+"op": "Kalendarz do rezerwacji zaraz pod nagłówkiem i logo klientów pod nim."
+},
+{
+"img": "calcena-0",
+"h": [
+"cennik-na-stronie",
+"efekt-odroznienia"
+],
+"st": "Cal.com, cennik",
+"u": "https://cal.com/pricing",
+"op": "Jedna ciemna karta wśród jasnych pokazuje polecany plan."
+},
+{
+"img": "tailwind-0",
+"h": [
+"tailwind-czy-wlasny-css",
+"hero-z-kodem-lub-terminalem",
+"para-jednorodna-jedna-rodzina-zmienna",
+"siatka-i-kolumny",
+"zmienne-css-i-tokeny"
+],
+"st": "Tailwind CSS",
+"u": "https://tailwindcss.com/",
+"op": "Widoczne linie siatki i kod, który za chwilę zmieni kartę obok."
+},
+{
+"img": "tailwind-2",
+"h": [
+"pasek-zaufania-logo-i-liczby",
+"siatka-css"
+],
+"st": "Tailwind CSS",
+"u": "https://tailwindcss.com/",
+"op": "Duża ściana logo w równej siatce, wszystkie w czerni."
+},
+{
+"img": "ghostty-0",
+"h": [
+"terminal-i-ascii",
+"hero-jak-plakat-z-jednym-obiektem",
+"ruch-tekstu"
+],
+"st": "Ghostty",
+"u": "https://ghostty.org/",
+"op": "Duch z ASCII w oknie terminala i dwa przyciski. To cała strona."
+},
+{
+"img": "rauno-0",
+"h": [
+"profil-i-portfolio",
+"bauhaus",
+"para-jednorodna-jedna-rodzina-zmienna"
+],
+"st": "Rauno Freiberg",
+"u": "https://rauno.me/",
+"op": "Zdanie o sobie wchodzi na żółte koło."
+},
+{
+"img": "rauno-1",
+"h": [
+"kinetyczna-typografia",
+"bauhaus",
+"animacja-sterowana-przewijaniem"
+],
+"st": "Rauno Freiberg",
+"u": "https://rauno.me/",
+"op": "Koła i litery przesuwają się w bok jak plakaty na ścianie."
+},
+{
+"img": "josh-0",
+"h": [
+"profil-i-portfolio",
+"ilustrowana-scena",
+"estetyka-a-uzytecznosc"
+],
+"st": "Josh W. Comeau",
+"u": "https://www.joshwcomeau.com/",
+"op": "Własna postać pod tęczą, a pod nią od razu artykuły."
+},
+{
+"img": "evil-0",
+"h": [
+"terminal-i-ascii",
+"vaporwave-i-synthwave",
+"cyberpunk-i-hud",
+"y2k-i-chrom"
+],
+"st": "Evil Martians",
+"u": "https://evilmartians.com/",
+"op": "Świecący napis, linie jak na radarze i pomarańcz na bordowym."
+},
+{
+"img": "astro-0",
+"h": [
+"jasny-saas-z-gradientem",
+"gradient-i-tekstura-z-powodem",
+"hero-z-kodem-lub-terminalem"
+],
+"st": "Astro",
+"u": "https://astro.build/",
+"op": "Fioletowa poświata tylko na górze i komenda do skopiowania pod przyciskiem."
+},
+{
+"img": "astro-2",
+"h": [
+"porownanie",
+"gesty-panel-danych",
+"kolory-stanow"
+],
+"st": "Astro",
+"u": "https://astro.build/",
+"op": "Wykres słupkowy zamiast przymiotników. Kolor ma tylko własny wynik."
+},
+{
+"img": "astro-3",
+"h": [
+"hero-z-kodem-lub-terminalem",
+"zakladki"
+],
+"st": "Astro",
+"u": "https://astro.build/",
+"op": "Kod po lewej, gotowa karta po prawej."
+},
+{
+"img": "motion-0",
+"h": [
+"hero-z-filmem-lub-klatkami",
+"sprezyna-w-css",
+"czasy-i-krzywe-ruchu"
+],
+"st": "Motion",
+"u": "https://motion.dev/",
+"op": "Biblioteka do animacji pokazuje animację, a nie opis."
+},
+{
+"img": "radix-0",
+"h": [
+"jasny-saas-z-gradientem",
+"role-kolorow-i-tokeny",
+"bliskosc-i-wspolny-obszar"
+],
+"st": "Radix",
+"u": "https://www.radix-ui.com/",
+"op": "Karty komponentów wystają zza krawędzi i mówią, że jest ich więcej."
+},
+{
+"img": "typeform-0",
+"h": [
+"gradient-i-tekstura-z-powodem",
+"para-wydawnicza-szeryf-i-czytelny-grotesk"
+],
+"st": "Typeform",
+"u": "https://www.typeform.com/",
+"op": "Szeryfowy nagłówek na ciemnym fiolecie i trzy krótkie wejścia pod nim."
+},
+{
+"img": "shadcn-0",
+"h": [
+"bento",
+"dobre-wartosci-domyslne"
+],
+"st": "shadcn/ui",
+"u": "https://ui.shadcn.com/",
+"op": "Prawdziwe komponenty ułożone w mozaikę zamiast opisów."
+},
+{
+"img": "shadcn-1",
+"h": [
+"bento",
+"gestosc-informacji"
+],
+"st": "shadcn/ui",
+"u": "https://ui.shadcn.com/",
+"op": "Karty różnej wysokości w kolumnach, każda z jednym zadaniem."
+},
+{
+"img": "stripe-0",
+"h": [
+"jasny-saas-z-gradientem",
+"gradient-i-tekstura-z-powodem",
+"pasek-zaufania-logo-i-liczby"
+],
+"st": "Stripe",
+"u": "https://stripe.com/",
+"op": "Gradient wchodzi z jednego rogu, a reszta strony zostaje biała. Pod spodem przesuwa się pasek logo."
+},
+{
+"img": "stripe-1",
+"h": [
+"funkcje-jako-bento",
+"bento"
+],
+"st": "Stripe",
+"u": "https://stripe.com/",
+"op": "Każdy kafelek pokazuje fragment produktu, a nie ikonę."
+},
+{
+"img": "stripe-2",
+"h": [
+"bento",
+"metoda-sanzo-wady-w-interfejsie"
+],
+"st": "Stripe",
+"u": "https://stripe.com/",
+"op": "Te same kolory gradientu wracają w kafelkach i spinają stronę."
+},
+{
+"img": "notion-0",
+"h": [
+"hero-wysrodkowany-z-produktem",
+"pierwsze-50-milisekund"
+],
+"st": "Notion",
+"u": "https://www.notion.com/",
+"op": "Krótki nagłówek, dwa przyciski i ucięty zrzut, który zachęca do przewijania."
+},
+{
+"img": "raycast-0",
+"h": [
+"hero-wysrodkowany-z-produktem",
+"szklo",
+"ciemny-interfejs-narzedzia"
+],
+"st": "Raycast",
+"u": "https://www.raycast.com/",
+"op": "Jeden jasny przycisk jest najmocniejszym punktem ciemnego ekranu."
+},
+{
+"img": "raycast-1",
+"h": [
+"paleta-polecen-h",
+"szklo",
+"ciemny-interfejs-narzedzia"
+],
+"st": "Raycast",
+"u": "https://www.raycast.com/",
+"op": "Okno wyszukiwania komend pokazane jako produkt."
+},
+{
+"img": "linear-0",
+"h": [
+"ciemny-interfejs-narzedzia",
+"ciemny-motyw",
+"hierarchia-przez-grubosc-i-kolor",
+"neutralne-z-odcieniem"
+],
+"st": "Linear",
+"u": "https://linear.app/",
+"op": "Prawie bez koloru. Hierarchię budują jasność tekstu i cienkie linie."
+},
+{
+"img": "vercel-0",
+"h": [
+"hero-jak-plakat-z-jednym-obiektem",
+"styl-szwajcarski",
+"biel-jako-narzedzie"
+],
+"st": "Vercel",
+"u": "https://vercel.com/",
+"op": "Jeden czarny trójkąt, nagłówek po lewej, trzy krótkie linie po prawej."
+},
+{
+"img": "framer-2",
+"h": [
+"hero-z-zywym-produktem",
+"panel-boczny-aplikacji"
+],
+"st": "Framer",
+"u": "https://www.framer.com/",
+"op": "Ekran edytora jest główną ilustracją. Kolor wnosi projekt otwarty w środku."
+},
+{
+"img": "m-stripe-mega",
+"h": [
+"mega-menu",
+"prawo-hicka-i-nadmiar-wyboru",
+"porcjowanie-i-pamiec-robocza"
+],
+"st": "Stripe, otwarte menu",
+"u": "https://stripe.com/",
+"op": "Otwarte menu Stripe: grupy z nagłówkami zamiast jednej długiej listy."
+},
+{
+"img": "m-vercel-mega",
+"h": [
+"mega-menu"
+],
+"st": "Vercel, otwarte menu",
+"u": "https://vercel.com/",
+"op": "Otwarte menu Vercela: trzy kolumny linków, a strona pod spodem blednie."
+},
+{
+"img": "m-linear-mega",
+"h": [
+"mega-menu",
+"gorny-pasek-nawigacji"
+],
+"st": "Linear, otwarte menu",
+"u": "https://linear.app/",
+"op": "Otwarte menu Linear: mały panel, przy każdym linku jedno zdanie opisu."
+},
+{
+"img": "m-framer-mega",
+"h": [
+"mega-menu"
+],
+"st": "Framer, otwarte menu",
+"u": "https://www.framer.com/",
+"op": "Otwarte menu Framera: krótkie kolumny i jeden wyróżniony kafel po prawej."
+},
+{
+"img": "mm-graza",
+"h": [
+"pelnoekranowe-menu-typograficzne",
+"landing-page-na-telefonie"
+],
+"st": "Graza na telefonie",
+"u": "https://www.graza.co/",
+"op": "Menu Grazy na telefonie: zdjęcia produktów na górze, pod nimi lista kategorii."
+},
+{
+"img": "mm-teenage",
+"h": [
+"pelnoekranowe-menu-typograficzne",
+"katalog-techniczny"
+],
+"st": "Teenage Engineering na telefonie",
+"u": "https://teenage.engineering/products",
+"op": "Menu Teenage Engineering na telefonie: cały katalog od razu, bez rozwijania."
+},
+{
+"img": "mm-stripe",
+"h": [
+"pelnoekranowe-menu-typograficzne",
+"prawo-fittsa"
+],
+"st": "Stripe na telefonie",
+"u": "https://stripe.com/",
+"op": "Menu Stripe na telefonie: sześć pozycji i dwa przyciski przy kciuku."
+},
+{
+"img": "mm-apple",
+"h": [
+"pelnoekranowe-menu-typograficzne",
+"wyszukiwanie-i-filtry"
+],
+"st": "Apple, AirPods Pro na telefonie",
+"u": "https://www.apple.com/airpods-pro/",
+"op": "Wyszukiwarka Apple na telefonie: zanim coś wpiszesz, dostajesz skróty."
+},
+{
+"img": "mob-airbnb-0",
+"h": [
+"dolny-pasek-mobilny",
+"cele-dotyku"
+],
+"st": "Airbnb na telefonie",
+"u": "https://www.airbnb.com/",
+"op": "Airbnb na telefonie: wyszukiwarka na górze, stały pasek pozycji na dole."
+},
+{
+"img": "mob-stripe-0",
+"h": [
+"landing-page-na-telefonie",
+"punkty-lamania-i-zapytania-o-kontener",
+"plynne-rozmiary"
+],
+"st": "Stripe na telefonie",
+"u": "https://stripe.com/",
+"op": "Ten sam gradient i tekst, a przyciski na całą szerokość."
+},
+{
+"img": "mob-wise-0",
+"h": [
+"landing-page-na-telefonie",
+"plynna-wielkosc-liter",
+"cele-dotyku"
+],
+"st": "Wise na telefonie",
+"u": "https://wise.com/",
+"op": "Nagłówek zajmuje pół ekranu, przycisk jest duży i sam."
+},
+{
+"img": "mob-gumroad-0",
+"h": [
+"landing-page-na-telefonie",
+"plynne-rozmiary"
+],
+"st": "Gumroad na telefonie",
+"u": "https://gumroad.com/",
+"op": "Monety zostają, ale przy krawędzi, żeby nie wchodziły na tekst."
+},
+{
+"img": "mob-duolingo-0",
+"h": [
+"landing-page-na-telefonie",
+"zapytania-kontenerowe"
+],
+"st": "Duolingo na telefonie",
+"u": "https://www.duolingo.com/",
+"op": "Obraz, zdanie i przycisk, w kolejności czytania."
+},
+{
+"img": "m-raycast-wyspa",
+"h": [
+"plywajaca-wyspa",
+"karty"
+],
+"st": "Raycast Store",
+"u": "https://www.raycast.com/store",
+"op": "Pasek Raycasta zostaje na górze jako osobna, przezroczysta płytka."
+},
+{
+"img": "m-tailwind-docs",
+"h": [
+"panel-boczny-aplikacji",
+"okruszki-i-spis-tresci-ze-sledzeniem",
+"dlugosc-wiersza-i-interlinia"
+],
+"st": "Tailwind CSS, dokumentacja",
+"u": "https://tailwindcss.com/docs/grid-template-columns",
+"op": "Dokumentacja: rozdziały po lewej, spis strony po prawej, wąski tekst w środku."
+},
+{
+"img": "m-mdn-toc",
+"h": [
+"okruszki-i-spis-tresci-ze-sledzeniem",
+"prosty-jezyk-i-czytelny-sklad",
+"dlugosc-wiersza-i-interlinia"
+],
+"st": "MDN",
+"u": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid",
+"op": "Okruszki nad tekstem, a w spisie po prawej zaznaczona bieżąca sekcja."
+},
+{
+"img": "m-shadcn-cmdk",
+"h": [
+"paleta-polecen-h"
+],
+"st": "shadcn/ui",
+"u": "https://ui.shadcn.com/",
+"op": "Otwarta paleta poleceń: najpierw podpowiedzi, potem wyniki."
+},
+{
+"img": "k-dropdown",
+"h": [
+"menu-kontekstowe",
+"wyskakujace-okienka-przy-elemencie"
+],
+"st": "shadcn/ui, dropdown menu",
+"u": "https://ui.shadcn.com/docs/components/dropdown-menu",
+"op": "Otwarte menu z grupami, skrótami po prawej i oddzielonym wylogowaniem."
+},
+{
+"img": "k-context",
+"h": [
+"menu-kontekstowe"
+],
+"st": "shadcn/ui, context menu",
+"u": "https://ui.shadcn.com/docs/components/context-menu",
+"op": "Menu pod prawym przyciskiem myszy, otwarte przy kursorze."
+},
+{
+"img": "k-menubar",
+"h": [
+"menu-kontekstowe",
+"gorny-pasek-nawigacji"
+],
+"st": "shadcn/ui, menubar",
+"u": "https://ui.shadcn.com/docs/components/menubar",
+"op": "Pasek menu jak w programie na komputerze, z otwartym „File”."
+},
+{
+"img": "k-navmenu",
+"h": [
+"mega-menu",
+"wyskakujace-okienka-przy-elemencie"
+],
+"st": "shadcn/ui, navigation menu",
+"u": "https://ui.shadcn.com/docs/components/navigation-menu",
+"op": "Małe mega menu: tytuł i zdanie opisu przy każdej pozycji."
+},
+{
+"img": "k-tabs",
+"h": [
+"zakladki"
+],
+"st": "shadcn/ui, tabs",
+"u": "https://ui.shadcn.com/docs/components/tabs",
+"op": "Zakładki jako przełącznik w szarym torze. Aktywna jest biała."
+},
+{
+"img": "k-sidebar",
+"h": [
+"panel-boczny-aplikacji"
+],
+"st": "shadcn/ui, sidebar",
+"u": "https://ui.shadcn.com/docs/components/sidebar",
+"op": "Gotowy panel boczny: zespół na górze, konto na dole, grupy w środku."
+},
+{
+"img": "k-dialog",
+"h": [
+"okno-modalne-panel-i-popover",
+"natywne-okno-dialogowe"
+],
+"st": "shadcn/ui, dialog",
+"u": "https://ui.shadcn.com/docs/components/dialog",
+"op": "Okno z dwoma polami, a tło jest rozmyte i przyciemnione."
+},
+{
+"img": "k-drawer",
+"h": [
+"okno-modalne-panel-i-popover"
+],
+"st": "shadcn/ui, sheet",
+"u": "https://ui.shadcn.com/docs/components/sheet",
+"op": "Panel z boku: ta sama treść, ale widać, skąd się wzięła."
+},
+{
+"img": "k-popover",
+"h": [
+"okno-modalne-panel-i-popover",
+"wyskakujace-okienka-przy-elemencie"
+],
+"st": "shadcn/ui, popover",
+"u": "https://ui.shadcn.com/docs/components/popover",
+"op": "Małe okienko przy przycisku do szybkich ustawień."
+},
+{
+"img": "k-toast",
+"h": [
+"optymistyczna-zmiana",
+"toast-i-komunikat-w-miejscu",
+"cofnij-zamiast-pytac"
+],
+"st": "shadcn/ui, sonner",
+"u": "https://ui.shadcn.com/docs/components/sonner",
+"op": "Komunikat w rogu nie przerywa pracy."
+},
+{
+"img": "k-tooltip",
+"h": [
+"podpowiedz-po-najechaniu"
+],
+"st": "shadcn/ui, tooltip",
+"u": "https://ui.shadcn.com/docs/components/tooltip",
+"op": "Czarna etykieta z krótkim opisem i strzałką do przycisku."
+},
+{
+"img": "k-kalendarz",
+"h": [
+"wybor-daty-i-terminu"
+],
+"st": "shadcn/ui, date picker",
+"u": "https://ui.shadcn.com/docs/components/date-picker",
+"op": "Kalendarz otwierany z pola, dzień zaznaczony mocnym kolorem."
+},
+{
+"img": "k-pole",
+"h": [
+"pole-i-uklad-formularza",
+"walidacja-w-odpowiednim-momencie"
+],
+"st": "shadcn/ui, field",
+"u": "https://ui.shadcn.com/docs/components/field",
+"op": "Etykieta nad polem, opis pod nią, krótkie pola w jednym rzędzie."
+},
+{
+"img": "k-switch",
+"h": [
+"kontrolki-wyboru"
+],
+"st": "shadcn/ui, radio group",
+"u": "https://ui.shadcn.com/docs/components/radio-group",
+"op": "Trzy opcje do wyboru, wszystkie widoczne od razu."
+},
+{
+"img": "k-select",
+"h": [
+"kontrolki-wyboru"
+],
+"st": "shadcn/ui, select",
+"u": "https://ui.shadcn.com/docs/components/select",
+"op": "Lista rozwijana na więcej niż kilka opcji."
+},
+{
+"img": "k-tabela",
+"h": [
+"listy-i-tabele-danych"
+],
+"st": "shadcn/ui, data table",
+"u": "https://ui.shadcn.com/docs/components/data-table",
+"op": "Tabela z filtrem, zaznaczaniem i kwotą wyrównaną do prawej."
+},
+{
+"img": "k-badge",
+"h": [
+"plakietki-i-statusy",
+"kolory-stanow"
+],
+"st": "shadcn/ui, badge",
+"u": "https://ui.shadcn.com/docs/components/badge",
+"op": "Cztery odmiany plakietki. Czerwień jest tylko dla błędu."
+},
+{
+"img": "k-empty",
+"h": [
+"widok-bez-danych"
+],
+"st": "shadcn/ui, empty",
+"u": "https://ui.shadcn.com/docs/components/empty",
+"op": "Ikona, zdanie i przycisk, od którego zaczyna się praca."
+},
+{
+"img": "k-skeleton",
+"h": [
+"szkielety-i-wskazniki-ladowania"
+],
+"st": "shadcn/ui, skeleton",
+"u": "https://ui.shadcn.com/docs/components/skeleton",
+"op": "Szare kształty w miejscu awatara i dwóch linii tekstu."
+},
+{
+"img": "k-spinner",
+"h": [
+"szkielety-i-wskazniki-ladowania",
+"progi-czasu-reakcji"
+],
+"st": "shadcn/ui, spinner",
+"u": "https://ui.shadcn.com/docs/components/spinner",
+"op": "Mały wskaźnik z opisem, co się właśnie dzieje."
+},
+{
+"img": "k-alert",
+"h": [
+"toast-i-komunikat-w-miejscu",
+"komunikaty-bledow-ktore-pomagaja"
+],
+"st": "shadcn/ui, alert",
+"u": "https://ui.shadcn.com/docs/components/alert",
+"op": "Komunikat w treści strony: ikona, tytuł, jedno zdanie."
+},
+{
+"img": "k-accordion",
+"h": [
+"pytania-i-odpowiedzi"
+],
+"st": "shadcn/ui, accordion",
+"u": "https://ui.shadcn.com/docs/components/accordion",
+"op": "Pytania zwinięte, z cienką linią i strzałką po prawej."
+},
+{
+"img": "e-tasks",
+"h": [
+"listy-i-tabele-danych",
+"gesty-panel-danych",
+"plakietki-i-statusy",
+"wyszukiwanie-i-filtry"
+],
+"st": "shadcn/ui, przykład listy",
+"u": "https://ui.shadcn.com/examples/tasks",
+"op": "Lista zadań: filtr na górze, status z ikoną i jedna linia na rekord."
+},
+{
+"img": "e-dashboard",
+"h": [
+"ekran-glowny-aplikacji",
+"gesty-panel-danych",
+"skale-w-oklch"
+],
+"st": "shadcn/ui, przykład panelu",
+"u": "https://ui.shadcn.com/examples/dashboard",
+"op": "Cztery liczby na górze, wykres pod nimi, menu z boku."
+},
+{
+"img": "e-login",
+"h": [
+"ekran-logowania",
+"formularz-kontaktowy-ktory-ktos-wysle",
+"mniej-pol"
+],
+"st": "shadcn/ui, przykład rejestracji",
+"u": "https://ui.shadcn.com/examples/authentication",
+"op": "Jedno pole i jeden przycisk. Druga połowa jest dla marki."
+},
+{
+"img": "404-vercel",
+"h": [
+"ekran-logowania",
+"kontrolki-wyboru"
+],
+"st": "Vercel, logowanie",
+"u": "https://vercel.com/",
+"op": "Logowanie do Vercela: e-mail na górze, dalej duże przyciski z kontami."
+},
+{
+"img": "404-linear",
+"h": [
+"ekran-logowania",
+"mniej-pol",
+"prawo-hicka-i-nadmiar-wyboru"
+],
+"st": "Linear, logowanie",
+"u": "https://linear.app/",
+"op": "Logowanie do Linear: jeden sposób wyróżniony, reszta spokojna."
+},
+{
+"img": "e-airbnb",
+"h": [
+"wyszukiwanie-i-filtry",
+"prawo-jakoba",
+"dobre-wartosci-domyslne"
+],
+"st": "Airbnb",
+"u": "https://www.airbnb.com/",
+"op": "Po kliknięciu „Gdzie” od razu są podpowiedzi miejsc."
+},
+{
+"img": "e-airbnb-lista",
+"h": [
+"hero-jako-katalog",
+"karty",
+"wyszukiwanie-i-filtry",
+"prawo-jakoba"
+],
+"st": "Airbnb, wyniki",
+"u": "https://www.airbnb.com/s/Krakow--Poland/homes",
+"op": "Zdjęcie, cena, ocena. Filtry są nad listą i nic więcej nie przeszkadza."
+},
+{
+"img": "e-booking",
+"h": [
+"wybor-daty-i-terminu",
+"prawo-jakoba",
+"gestosc-informacji"
+],
+"st": "Booking.com",
+"u": "https://www.booking.com/",
+"op": "Dwa miesiące obok siebie, otwarte zaraz pod polem."
+},
+{
+"img": "a-porownanie",
+"h": [
+"porownanie",
+"stany-skrajne-danych"
+],
+"st": "Apple, porównanie",
+"u": "https://www.apple.com/iphone/compare/",
+"op": "Trzy modele w kolumnach, cena i zakup wysoko, szczegóły niżej."
+},
+{
+"img": "h-govuk",
+"h": [
+"wcag-2-2-w-praktyce",
+"prosty-jezyk-i-czytelny-sklad",
+"wzorce-skanowania-wzrokiem",
+"prawo-jakoba"
+],
+"st": "GOV.UK",
+"u": "https://www.gov.uk/",
+"op": "Duży tekst, mocny kontrast i wyszukiwarka jako główna czynność."
+},
+{
+"img": "h-govczytaj",
+"h": [
+"prosty-jezyk-i-czytelny-sklad",
+"teksty-w-interfejsie",
+"dlugosc-wiersza-i-interlinia",
+"czytnik-ekranu-i-semantyka-html",
+"powiekszanie-strony"
+],
+"st": "GOV.UK, podatek od auta",
+"u": "https://www.gov.uk/vehicle-tax",
+"op": "Krótkie zdania, lista tego, co przygotować, i linki opisane słowami."
+},
+{
+"img": "govuk-0",
+"h": [
+"cookies-i-zgody"
+],
+"st": "GOV.UK",
+"u": "https://www.gov.uk/",
+"op": "Baner cookies, w którym zgoda i odmowa wyglądają tak samo."
+},
+{
+"img": "fishwife-0",
+"h": [
+"cookies-i-zgody"
+],
+"st": "Fishwife",
+"u": "https://eatfishwife.com/",
+"op": "Małe okno zgody na dole. Odmowa jest obok zgody, w tym samym rozmiarze."
+},
+{
+"img": "yope-0",
+"h": [
+"zwodnicze-wzorce",
+"stany-skrajne-danych"
+],
+"st": "Yope",
+"u": "https://yope.me/",
+"op": "Okno na wejściu zasłania sklep. Informacja jest potrzebna, ale wystarczyłby pasek na górze."
+},
+{
+"img": "booking-0",
+"h": [
+"zwodnicze-wzorce"
+],
+"st": "Booking.com",
+"u": "https://www.booking.com/",
+"op": "Prośba o logowanie zasłania wyszukiwarkę, zanim ktokolwiek zdąży jej użyć."
+},
+{
+"img": "teadwent-0",
+"h": [
+"hero-w-kafelkach",
+"siatka-css",
+"proporcje-dominacji-koloru"
+],
+"st": "Teenage Engineering",
+"u": "https://teenage.engineering/",
+"op": "Kalendarz adwentowy z grudnia 2026: siatka białych odlewów, bez opisów, tylko numery."
+}
+]
+}

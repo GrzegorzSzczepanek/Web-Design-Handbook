@@ -1,0 +1,13 @@
+{
+  "name": "web-design-handbook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000 -d site",
+    "buduj": "python3 build.py",
+    "filmy": "python3 build.py --filmy",
+    "przyklady": "node narzedzia/zrzuty.mjs .",
+    "strony": "node narzedzia/praw.mjs narzedzia/strony-1.txt && node narzedzia/praw.mjs narzedzia/strony-2.txt && node narzedzia/praw.mjs narzedzia/strony-telefon.txt --mobile && node narzedzia/praw2.mjs && node narzedzia/cale.mjs && python3 narzedzia/mk_praw.py && python3 build.py"
+  },
+  "devDependencies": { "playwright": "^1.56.0" }
+}

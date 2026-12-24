@@ -1,0 +1,8 @@
+mob-duolingo https://www.duolingo.com/ 1
+mob-graza https://www.graza.co/ 2
+mob-apple https://www.apple.com/ 1
+mob-wise https://wise.com/ 2
+mob-stripe https://stripe.com/ 2
+mob-airbnb https://www.airbnb.com/ 1
+mob-linear https://linear.app/ 1
+mob-gumroad https://gumroad.com/ 1

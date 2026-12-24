@@ -1,0 +1,14 @@
+[
+{"t":"Robię landing page i mam pustkę","h":["szkielet-sekcji","jedna-obietnica","trzy-kierunki-przed-kodem","hero-podzielony","hero-jak-plakat-z-jednym-obiektem"]},
+{"t":"Strona wygląda jak z szablonu AI","h":["slady-ai-slopu-i-zamienniki","kierunek-z-miejsca-i-tematu","prompty-naprawcze","asymetria-i-rownowaga","prawdziwe-materialy"]},
+{"t":"Strona dla lokalnej firmy","h":["hero-z-portretem-wlasciciela","rustykalne-rzemioslo","formularz-kontaktowy-ktory-ktos-wysle","opinie-klientow","przekazanie-strony-klientowi"]},
+{"t":"Ludzie wchodzą i nic nie klikają","h":["test-pieciu-sekund","tekst-na-przycisku","rozbrajanie-obiekcji","efekt-odroznienia","gdzie-ludzie-odpadaja"]},
+{"t":"Nie umiem dobrać kolorów","h":["metoda-sanzo-wady-w-interfejsie","role-kolorow-i-tokeny","proporcje-dominacji-koloru","neutralne-z-odcieniem","kontrast-tekstu-i-elementow"]},
+{"t":"Tekst wygląda nudno","h":["wybor-kroju","para-plakatowa-ciezki-display-i-neutralny-tekst","skala-modularna","hierarchia-przez-grubosc-i-kolor","polska-typografia-w-sieci"]},
+{"t":"Projektuję menu","h":["gorny-pasek-nawigacji","pelnoekranowe-menu-typograficzne","plywajaca-wyspa","dolny-pasek-mobilny","mega-menu"]},
+{"t":"Aplikacja ma być wygodna","h":["progi-czasu-reakcji","cofnij-zamiast-pytac","dobre-wartosci-domyslne","autozapis-i-ochrona-pracy","komunikaty-bledow-ktore-pomagaja"]},
+{"t":"Buduję panel lub dashboard","h":["ekran-glowny-aplikacji","gesty-panel-danych","listy-i-tabele-danych","gestosc-informacji","widok-bez-danych"]},
+{"t":"Chcę ruchu, ale ze smakiem","h":["czasy-i-krzywe-ruchu","wcisniecie-przycisku","animacja-sterowana-przewijaniem","odslanianie-ksztaltem","kiedy-nie-animowac"]},
+{"t":"Zaczynam projekt z Claude Code","h":["brief-na-jedna-strone","szablon-design-md","szablon-tokens-css","reguly-dla-agenta-w-claude-md","jeden-wymiar-naraz"]},
+{"t":"Zaraz oddaję stronę","h":["checklista-przed-oddaniem","przeglad-na-telefonie","przeglad-dostepnosci-dla-vibe-codera","wydajnosc-strony","stany-skrajne-danych"]}
+]
