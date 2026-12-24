@@ -173,7 +173,8 @@ for c in R:
             o.append('### '+nag(h));cz=h['md'].split('\n\n',1);o.append(nieo(cz[0]))
             for x in h.get('praw',[]):
                 if not x['ob']: o.append(f"- [{x['st']}]({x['u']}): {x['op']}");continue
-                shutil.copy(f"site/img/pr-{x['img']}.jpg",V+'/obrazki/');o.append(f"![[pr-{x['img']}.jpg]]\n*[{x['st']}]({x['u']}), zrzut z grudnia 2026. {x['op']}*")
+                sk='publiczny szablon, stan na 24 grudnia 2026' if x['img'].startswith('sl-') else 'zrzut z grudnia 2026'
+                shutil.copy(f"site/img/pr-{x['img']}.jpg",V+'/obrazki/');o.append(f"![[pr-{x['img']}.jpg]]\n*[{x['st']}]({x['u']}), {sk}. {x['op']}*")
             if 'demo' in h:
                 g=obr(h['id'])
                 if 'slop' in h and (gs:=obr(h['id']+'-slop')): o.append(f'**Slop, zrobiony celowo źle przez nas:**\n![[{gs}]]\n\n**Ta sama treść po poprawce:**')

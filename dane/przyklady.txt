@@ -253,3 +253,26 @@ n-easing | czasy-i-krzywe | Lista gotowych krzywych z wyjaśnieniem, co robi ka�
 n-spring | sprezyna | Opis sprężyny przez sztywność, tłumienie i masę.
 s-motyw-vercel | jasny-i-ciemny, ciemny-motyw | Po lewej wersja jasna, po prawej ciemna. Trójkąt dostaje poświatę zamiast cienia.
 s-motyw-radix | jasny-i-ciemny, ciemny-motyw | Ten sam układ w obu motywach. Zmieniają się tylko role kolorów.
+# AI slop: publiczne szablony, na których widać cechę
+sl-calosc-caelo | strona-z-promptu | Cały zestaw naraz: wyśrodkowany nagłówek, fiolet na czerni, plakietka nad tytułem, trzy plany z wyróżnionym środkiem i rząd opinii.
+sl-grad-corex | fioletowy-gradient | Fioletowa poświata, plakietka NEW, wyśrodkowany nagłówek z jednym słowem inną czcionką i zrzut panelu pod przyciskiem.
+sl-grad-chatfinity | fioletowy-gradient | Jasna odmiana: liliowa mgiełka, plakietka, dwa przyciski obok siebie i kursywa szeryfowa w połowie nagłówka.
+sl-karty-solveo | trzy-karty | Sześć kart tej samej wielkości: kolorowe kółko z ikoną, dwa lub trzy słowa i jedno zdanie. Żadna nie jest ważniejsza od innych.
+sl-karty-corex | trzy-karty | Ta sama siatka na ciemnym tle. Ikona w kwadraciku, tytuł i opis powtórzone sześć razy.
+sl-krem-ledger | krem-szeryf | Kremowe tło, cienki szeryf, ostatnie słowo kursywą i małe wersaliki z numerem nad nagłówkiem. Terakoty tu nie ma.
+sl-krem-lume | krem-szeryf | Krem i szeryf przy zupełnie innej branży, tym razem z szałwiową zielenią zamiast terakoty.
+sl-neon-synthflows | czern-z-neonem | Prawie czarne tło, świecący pierścień za nagłówkiem i gwiazdki z informacją o zaufaniu klientów.
+sl-neon-verity | czern-z-neonem | Czerń i jeden świecący kolor na dole. Do tego plakietka i dwa przyciski na środku.
+sl-szklo-sphereai | szklane-karty | Półprzezroczyste pole i plakietki na niebieskich falach. Jasny tekst traci czytelność tam, gdzie tło jaśnieje.
+sl-szklo-glasso | szklane-karty | Cała strona z matowych, szklanych paneli. Drobny tekst leży na rozmytym tle o zmiennej jasności.
+sl-liczby-synthflows | zmyslone-liczby | Cztery wielkie liczby bez źródła i daty. W szablonie to miejsca do wypełnienia, na gotowej stronie trzeba wstawić własne albo usunąć sekcję.
+sl-hasla-spaceion | puste-hasla | „Harness the power of AI” pasuje do każdego produktu z AI i nie mówi, co ten konkretny robi.
+sl-hasla-assistly | puste-hasla | „Faster, smarter” bez odpowiedzi, szybciej od czego i o ile.
+sl-karta-lumen | karta-w-karcie | Zaokrąglona karta, a w niej kolejne zaokrąglone ramki przy każdym wierszu.
+sl-sekcje-sphereai | kazda-sekcja | Wyśrodkowany tytuł, zdanie, karty, przycisk i od nowa. Rytm powtarza się na wszystkich trzech widokach.
+sl-cennik-corex | cennik-z-najpopularniejszym | Trzy plany, środkowy podniesiony, obrysowany i z plakietką „Most Popular”.
+sl-cennik-lumen | cennik-z-najpopularniejszym | Ten sam układ w innych kolorach: środkowy plan z plakietką i jedynym pełnym przyciskiem.
+sl-panel-corex | panel-z-czterema | Powitanie z machającą dłonią, kafelki z okrągłymi kwotami i słupki, z których nie wynika żadna decyzja.
+sl-panel-lumen | panel-z-czterema | Wielka liczba, trzy małe kafelki i wykres słupkowy. Na plus krótkie wyjaśnienie zmiany po prawej.
+sl-iskry-spaceion | iskierki | Czteroramienna iskierka jako logo, powiększona na całą stopkę.
+sl-iskry-orbi | iskierki | Pastelowa, gradientowa kula jako twarz asystenta. Sześć stanów różni się głównie kształtem plamy, więc bez podpisu trudno je odróżnić.

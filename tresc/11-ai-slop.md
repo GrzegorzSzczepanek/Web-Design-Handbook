@@ -1,6 +1,8 @@
 # AI slop: jak go rozpoznać i naprawić
 
-Tak wyglądają strony po jednym prompcie w stylu „zrób mi nowoczesną stronę”. Wszystkie przykłady oznaczone jako slop zrobiliśmy celowo źle, a firmy są wymyślone. Numery pokazują miejsca, po których to widać. Przełącz na „Po poprawce”, a zobaczysz tę samą treść zaprojektowaną od nowa. Jeden taki ślad jeszcze nic nie znaczy, ale pięć naraz mówi każdemu, że nikt tu nie podjął decyzji.
+Tak wyglądają strony po jednym prompcie w stylu „zrób mi nowoczesną stronę”. Wszystkie przykłady oznaczone jako slop zrobiliśmy celowo źle, a firmy są wymyślone. Numery pokazują miejsca, po których to widać. Przełącz na „Po poprawce”, a zobaczysz tę samą treść zaprojektowaną od nowa. Przy większości objawów są też prawdziwe, publiczne szablony stron, na których widać tę samą cechę. Pokazujemy cechę, a nie oceniamy całego szablonu, i nie twierdzimy, że zrobiło go AI. Jeden taki ślad jeszcze nic nie znaczy, ale pięć naraz mówi każdemu, że nikt tu nie podjął decyzji.
+
+To się da policzyć: w [badaniu 1590 stron z działu Show HN](https://www.adriankrebs.ch/blog/design-slop/) 22% miało cztery lub więcej takich cech, 32% dwie lub trzy, a 46% najwyżej jedną. Autor zastrzega, że 5 do 10% trafień może być błędnych.
 
 ## Cała strona po jednym prompcie
 Przewiń obie wersje w ramce. Firma i oferta są te same.

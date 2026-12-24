@@ -2462,6 +2462,204 @@
 "st": "Radix, dwa motywy",
 "u": "https://www.radix-ui.com/",
 "op": "Ten sam układ w obu motywach. Zmieniają się tylko role kolorów."
+},
+{
+"img": "sl-calosc-caelo",
+"h": [
+"strona-z-promptu-zrob-mi-nowoczesna-strone"
+],
+"st": "Caelo, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/caelo/",
+"op": "Cały zestaw naraz: wyśrodkowany nagłówek, fiolet na czerni, plakietka nad tytułem, trzy plany z wyróżnionym środkiem i rząd opinii."
+},
+{
+"img": "sl-grad-corex",
+"h": [
+"fioletowy-gradient-w-hero"
+],
+"st": "CoreX, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/corex/",
+"op": "Fioletowa poświata, plakietka NEW, wyśrodkowany nagłówek z jednym słowem inną czcionką i zrzut panelu pod przyciskiem."
+},
+{
+"img": "sl-grad-chatfinity",
+"h": [
+"fioletowy-gradient-w-hero"
+],
+"st": "ChatFinity, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/chatfinity/",
+"op": "Jasna odmiana: liliowa mgiełka, plakietka, dwa przyciski obok siebie i kursywa szeryfowa w połowie nagłówka."
+},
+{
+"img": "sl-karty-solveo",
+"h": [
+"trzy-karty-z-emoji"
+],
+"st": "Solveo, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/solveo/",
+"op": "Sześć kart tej samej wielkości: kolorowe kółko z ikoną, dwa lub trzy słowa i jedno zdanie. Żadna nie jest ważniejsza od innych."
+},
+{
+"img": "sl-karty-corex",
+"h": [
+"trzy-karty-z-emoji"
+],
+"st": "CoreX, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/corex/",
+"op": "Ta sama siatka na ciemnym tle. Ikona w kwadraciku, tytuł i opis powtórzone sześć razy."
+},
+{
+"img": "sl-krem-ledger",
+"h": [
+"krem-szeryf-i-terakota"
+],
+"st": "LEDGER & CO., szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/ledger-co/",
+"op": "Kremowe tło, cienki szeryf, ostatnie słowo kursywą i małe wersaliki z numerem nad nagłówkiem. Terakoty tu nie ma."
+},
+{
+"img": "sl-krem-lume",
+"h": [
+"krem-szeryf-i-terakota"
+],
+"st": "Lumé, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/lum/",
+"op": "Krem i szeryf przy zupełnie innej branży, tym razem z szałwiową zielenią zamiast terakoty."
+},
+{
+"img": "sl-neon-synthflows",
+"h": [
+"czern-z-neonem-i-poswiata"
+],
+"st": "Synthflows, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/synthflows/",
+"op": "Prawie czarne tło, świecący pierścień za nagłówkiem i gwiazdki z informacją o zaufaniu klientów."
+},
+{
+"img": "sl-neon-verity",
+"h": [
+"czern-z-neonem-i-poswiata"
+],
+"st": "Verity, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/verity/",
+"op": "Czerń i jeden świecący kolor na dole. Do tego plakietka i dwa przyciski na środku."
+},
+{
+"img": "sl-szklo-sphereai",
+"h": [
+"szklane-karty-na-plamach-koloru"
+],
+"st": "SphereAI, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/sphereai/",
+"op": "Półprzezroczyste pole i plakietki na niebieskich falach. Jasny tekst traci czytelność tam, gdzie tło jaśnieje."
+},
+{
+"img": "sl-szklo-glasso",
+"h": [
+"szklane-karty-na-plamach-koloru"
+],
+"st": "Glasso, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/glasso/",
+"op": "Cała strona z matowych, szklanych paneli. Drobny tekst leży na rozmytym tle o zmiennej jasności."
+},
+{
+"img": "sl-liczby-synthflows",
+"h": [
+"zmyslone-liczby-i-opinie"
+],
+"st": "Synthflows, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/synthflows/",
+"op": "Cztery wielkie liczby bez źródła i daty. W szablonie to miejsca do wypełnienia, na gotowej stronie trzeba wstawić własne albo usunąć sekcję."
+},
+{
+"img": "sl-hasla-spaceion",
+"h": [
+"puste-hasla"
+],
+"st": "Spaceion, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/spaceion/",
+"op": "„Harness the power of AI” pasuje do każdego produktu z AI i nie mówi, co ten konkretny robi."
+},
+{
+"img": "sl-hasla-assistly",
+"h": [
+"puste-hasla"
+],
+"st": "Assistly, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/assistly/",
+"op": "„Faster, smarter” bez odpowiedzi, szybciej od czego i o ile."
+},
+{
+"img": "sl-karta-lumen",
+"h": [
+"karta-w-karcie-wszystko-okragle"
+],
+"st": "Lumen HQ, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/lumen-hq/",
+"op": "Zaokrąglona karta, a w niej kolejne zaokrąglone ramki przy każdym wierszu."
+},
+{
+"img": "sl-sekcje-sphereai",
+"h": [
+"kazda-sekcja-taka-sama"
+],
+"st": "SphereAI, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/sphereai/",
+"op": "Wyśrodkowany tytuł, zdanie, karty, przycisk i od nowa. Rytm powtarza się na wszystkich trzech widokach."
+},
+{
+"img": "sl-cennik-corex",
+"h": [
+"cennik-z-najpopularniejszym-planem"
+],
+"st": "CoreX, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/corex/",
+"op": "Trzy plany, środkowy podniesiony, obrysowany i z plakietką „Most Popular”."
+},
+{
+"img": "sl-cennik-lumen",
+"h": [
+"cennik-z-najpopularniejszym-planem"
+],
+"st": "Lumen HQ, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/lumen-hq/",
+"op": "Ten sam układ w innych kolorach: środkowy plan z plakietką i jedynym pełnym przyciskiem."
+},
+{
+"img": "sl-panel-corex",
+"h": [
+"panel-z-czterema-liczbami-i-wykresem"
+],
+"st": "CoreX, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/corex/",
+"op": "Powitanie z machającą dłonią, kafelki z okrągłymi kwotami i słupki, z których nie wynika żadna decyzja."
+},
+{
+"img": "sl-panel-lumen",
+"h": [
+"panel-z-czterema-liczbami-i-wykresem"
+],
+"st": "Lumen HQ, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/lumen-hq/",
+"op": "Wielka liczba, trzy małe kafelki i wykres słupkowy. Na plus krótkie wyjaśnienie zmiany po prawej."
+},
+{
+"img": "sl-iskry-spaceion",
+"h": [
+"iskierki-i-ai-w-kazdym-miejscu"
+],
+"st": "Spaceion, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/spaceion/",
+"op": "Czteroramienna iskierka jako logo, powiększona na całą stopkę."
+},
+{
+"img": "sl-iskry-orbi",
+"h": [
+"iskierki-i-ai-w-kazdym-miejscu"
+],
+"st": "Orbi Assistant, szablon Framer",
+"u": "https://www.framer.com/marketplace/templates/orbi-assistant/",
+"op": "Pastelowa, gradientowa kula jako twarz asystenta. Sześć stanów różni się głównie kształtem plamy, więc bez podpisu trudno je odróżnić."
 }
 ]
 }

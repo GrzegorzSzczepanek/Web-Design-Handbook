@@ -7,8 +7,8 @@ Wiesz, że strona ma wyglądać lepiej, ale nie wiesz, jak to nazwać? Tu znajdz
 ## Co jest w środku
 
 - **251 haseł** w jedenastu rozdziałach. Każde mówi, co to jest, jak tego użyć, na co uważać i co wkleić do AI.
-- **Galeria AI slopu**: 14 typowych wyników promptu „zrób mi nowoczesną stronę”, zrobionych celowo źle, z przełącznikiem na wersję po poprawce, listą kontrolną i promptem naprawczym.
-- **253 przykłady z prawdziwych stron**, od sklepu z oliwą po Stripe, opisanych przy hasłach, których dotyczą.
+- **Galeria AI slopu**: 14 typowych wyników promptu „zrób mi nowoczesną stronę”, zrobionych celowo źle, z przełącznikiem na wersję po poprawce, listą kontrolną i promptem naprawczym. Przy większości także linki do publicznych szablonów, na których widać tę samą cechę.
+- **275 przykładów z prawdziwych stron i szablonów**, od sklepu z oliwą po Stripe, opisanych przy hasłach, których dotyczą.
 - **174 własne przykłady** w HTML i CSS, które można powiększyć i skopiować.
 - **72 palety z rolami kolorów** i **348 kombinacji Sanzo Wady**, pokazane od razu na stronie, w panelu i w artykule.
 - **Kolory 130 znanych marek** i biblioteka książek, kanałów, artykułów i filmów.
@@ -100,4 +100,6 @@ Po zmianie treści uruchom `python3 build.py`. Format haseł opisuje [JAK-PISAC-
 - Dzieła w przykładach stylów historycznych: zbiory The Met, domena publiczna.
 - Kombinacje Sanzo Wady: [mattdesl/dictionary-of-colour-combinations](https://github.com/mattdesl/dictionary-of-colour-combinations), licencja MIT.
 - Kolory marek: [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), licencja MIT. To analiza społeczności, a nie oficjalne księgi marek.
+- Szablony w galerii AI slopu służą jako ilustracja konkretnej cechy. Nie oceniamy ich w całości i nie twierdzimy, że zrobiło je AI.
+- Zrzuty tych szablonów trzeba zrobić ręcznie z podanych linków, bo `npm run strony` ich nie pobiera.
 - Marki w naszych przykładach są wymyślone. Nazwy prawdziwych firm należą do ich właścicieli.
