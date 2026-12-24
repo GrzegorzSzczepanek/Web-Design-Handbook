@@ -33,25 +33,28 @@ for f in sorted(glob.glob('tresc/[0-9][0-9]-*.md')):
     for nr,l in enumerate(open(f,encoding='utf-8').read().split('\n'),1):
         if fence is not None:
             if l.strip()=='```':
-                if fence[0] in('demo','slop'):
+                if fence[0] in('demo','slop','krok','inny'):
                     if h is None: BL.append(f'{f}:{nr}: demo poza hasłem')
                     else:
                         d='\n'.join(fence[2])
                         for zle in (r'<script',r'\son\w+=',r'<img',r'<iframe',r'url\(\s*["\']?http',r'@import',r'(?:^|[}\s,])(?:html|body|:root)\s*[{,]'):
                             if re.search(zle,d,re.I): OST.append(f'{h["id"]}: demo zawiera {zle}')
                         if fence[0]=='slop': h['slop']=d;h['sfonty']=fence[1]
+                        elif fence[0]=='krok': h.setdefault('kroki',[]).append({'n':fence[5],'d':d,'f':fence[1]})
+                        elif fence[0]=='inny': h['inny']=d;h['ifonty']=fence[1]
                         elif 'demo' in h: OST.append(f'{h["id"]}: drugie demo pominięte')
                         else:
                             h['demo']=d;h['fonty']=fence[1]
                             if fence[4]: h['wsk']=fence[4]
+                            if fence[5]: h['po']=fence[5]
                 else: buf+=['```'+fence[1]]+fence[2]+['```']
                 fence=None
             else: fence[2].append(l)
             continue
         m=re.match(r'\s*```(\w*)(.*)$',l)
         if m:
-            if m.group(1) in('demo','slop'):
-                zrzuc();q=re.search(r'fonts="([^"]*)"',m.group(2));w=re.search(r'wsk="([^"]*)"',m.group(2));fence=(m.group(1),q.group(1) if q else '',[],nr,w.group(1) if w else '')
+            if m.group(1) in('demo','slop','krok','inny'):
+                zrzuc();q=re.search(r'fonts="([^"]*)"',m.group(2));w=re.search(r'wsk="([^"]*)"',m.group(2));nz=re.search(r' n="([^"]*)"',m.group(2));fence=(m.group(1),q.group(1) if q else '',[],nr,w.group(1) if w else '',nz.group(1) if nz else '')
             else: fence=('kod',m.group(1),[],nr)
             continue
         if l.startswith('### '):
@@ -121,7 +124,7 @@ for x in PR['kadry']:
     x['ob']=int(os.path.exists(f'site/img/pr-{x["img"]}.jpg'))  # bez zrzutu zostaje link z opisem
     for i in x['h']:
         if i not in pid: BL.append(f'prawdziwe: nie ma hasła {i}');continue
-        pid[i].setdefault('praw',[]).append({k:x[k] for k in('img','st','u','op','ob')})
+        pid[i].setdefault('praw',[]).append({k:x[k] for k in('img','st','u','op','ob','w') if k in x})
 def wiersze(p,l): open(p,'w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in l)+'\n]\n')
 for f in glob.glob('site/dane/*.json'): os.remove(f)
 filmy={}
@@ -171,17 +174,28 @@ for c in R:
         if s['i']: o.append(nieo(s['i']))
         for h in s['h']:
             o.append('### '+nag(h));cz=h['md'].split('\n\n',1);o.append(nieo(cz[0]))
-            for x in h.get('praw',[]):
-                if not x['ob']: o.append(f"- [{x['st']}]({x['u']}): {x['op']}");continue
+            def prawdziwe(x):
+                if not x['ob']: o.append(f"- [{x['st']}]({x['u']}): {x['op']}");return
                 sk='publiczny szablon, stan na 24 grudnia 2026' if x['img'].startswith('sl-') else 'zrzut z grudnia 2026'
                 shutil.copy(f"site/img/pr-{x['img']}.jpg",V+'/obrazki/');o.append(f"![[pr-{x['img']}.jpg]]\n*[{x['st']}]({x['u']}), {sk}. {x['op']}*")
+            if 'slop' not in h:
+                for x in h.get('praw',[]): prawdziwe(x)
             if 'demo' in h:
                 g=obr(h['id'])
-                if 'slop' in h and (gs:=obr(h['id']+'-slop')): o.append(f'**Slop, zrobiony celowo źle przez nas:**\n![[{gs}]]\n\n**Ta sama treść po poprawce:**')
+                if 'slop' in h and (gs:=obr(h['id']+'-slop')): o.append(f'**Slop, zrobiony celowo źle przez nas:**\n![[{gs}]]')
+                for i,k in enumerate(h.get('kroki',[])):
+                    if ks:=obr(f"{h['id']}-k{i}"): o.append(f"**{k['n']}:**\n![[{ks}]]")
+                if 'slop' in h: o.append(f"**{h.get('po','Po poprawce, ten sam układ')}:**")
                 if g: o.append(f'![[{g}]]\n*Nasz przykład, nie istniejąca strona.*'+(f"\n\n{h['wsk']}" if 'wsk' in h else ''))
                 else: bez.append(h['id'])
             if len(cz)>1: o.append(nieo(cz[1]))
-            if 'demo' in h: o.append('> [!code]- Kod przykładu'+(f" (fonty: {h['fonty']})" if h['fonty'] else '')+'\n> ```html\n'+cyt(h['demo'])+'\n> ```')
+            if 'inny' in h and (gi:=obr(h['id']+'-inny')): o.append(f'**Inny kierunek, projekt od zera:**\n![[{gi}]]')
+            if 'slop' in h:
+                for w,t in(('zle','Zły wzorzec, na prawdziwych szablonach'),('dobrze','Ta sama cecha użyta dobrze')):
+                    if l:=[x for x in h.get('praw',[]) if x.get('w')==w]:
+                        o.append(f'**{t}:**')
+                        for x in l: prawdziwe(x)
+            if 'demo' in h: o.append('> [!code]- Kod przykładu'+(f" (fonty: {h['fonty']})" if h['fonty'] else '')+'\n> ```html\n'+cyt(re.sub(r'<i class="z"[^>]*>\d</i>','',h['demo']))+'\n> ```')
             if h['prompt']: o.append('> [!example]+ Prompt\n> '+h['prompt'])
             if h['z']: o.append('**Źródła:** '+' · '.join(lnk(z) for z in h['z']))
         l=[]

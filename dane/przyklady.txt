@@ -253,26 +253,26 @@ n-easing | czasy-i-krzywe | Lista gotowych krzywych z wyjaśnieniem, co robi ka�
 n-spring | sprezyna | Opis sprężyny przez sztywność, tłumienie i masę.
 s-motyw-vercel | jasny-i-ciemny, ciemny-motyw | Po lewej wersja jasna, po prawej ciemna. Trójkąt dostaje poświatę zamiast cienia.
 s-motyw-radix | jasny-i-ciemny, ciemny-motyw | Ten sam układ w obu motywach. Zmieniają się tylko role kolorów.
-# AI slop: publiczne szablony, na których widać cechę
-sl-calosc-caelo | strona-z-promptu | Cały zestaw naraz: wyśrodkowany nagłówek, fiolet na czerni, plakietka nad tytułem, trzy plany z wyróżnionym środkiem i rząd opinii.
-sl-grad-corex | fioletowy-gradient | Fioletowa poświata, plakietka NEW, wyśrodkowany nagłówek z jednym słowem inną czcionką i zrzut panelu pod przyciskiem.
-sl-grad-chatfinity | fioletowy-gradient | Jasna odmiana: liliowa mgiełka, plakietka, dwa przyciski obok siebie i kursywa szeryfowa w połowie nagłówka.
-sl-karty-solveo | trzy-karty | Sześć kart tej samej wielkości: kolorowe kółko z ikoną, dwa lub trzy słowa i jedno zdanie. Żadna nie jest ważniejsza od innych.
-sl-karty-corex | trzy-karty | Ta sama siatka na ciemnym tle. Ikona w kwadraciku, tytuł i opis powtórzone sześć razy.
-sl-krem-ledger | krem-szeryf | Kremowe tło, cienki szeryf, ostatnie słowo kursywą i małe wersaliki z numerem nad nagłówkiem. Terakoty tu nie ma.
-sl-krem-lume | krem-szeryf | Krem i szeryf przy zupełnie innej branży, tym razem z szałwiową zielenią zamiast terakoty.
-sl-neon-synthflows | czern-z-neonem | Prawie czarne tło, świecący pierścień za nagłówkiem i gwiazdki z informacją o zaufaniu klientów.
-sl-neon-verity | czern-z-neonem | Czerń i jeden świecący kolor na dole. Do tego plakietka i dwa przyciski na środku.
-sl-szklo-sphereai | szklane-karty | Półprzezroczyste pole i plakietki na niebieskich falach. Jasny tekst traci czytelność tam, gdzie tło jaśnieje.
-sl-szklo-glasso | szklane-karty | Cała strona z matowych, szklanych paneli. Drobny tekst leży na rozmytym tle o zmiennej jasności.
-sl-liczby-synthflows | zmyslone-liczby | Cztery wielkie liczby bez źródła i daty. W szablonie to miejsca do wypełnienia, na gotowej stronie trzeba wstawić własne albo usunąć sekcję.
-sl-hasla-spaceion | puste-hasla | „Harness the power of AI” pasuje do każdego produktu z AI i nie mówi, co ten konkretny robi.
-sl-hasla-assistly | puste-hasla | „Faster, smarter” bez odpowiedzi, szybciej od czego i o ile.
-sl-karta-lumen | karta-w-karcie | Zaokrąglona karta, a w niej kolejne zaokrąglone ramki przy każdym wierszu.
-sl-sekcje-sphereai | kazda-sekcja | Wyśrodkowany tytuł, zdanie, karty, przycisk i od nowa. Rytm powtarza się na wszystkich trzech widokach.
-sl-cennik-corex | cennik-z-najpopularniejszym | Trzy plany, środkowy podniesiony, obrysowany i z plakietką „Most Popular”.
-sl-cennik-lumen | cennik-z-najpopularniejszym | Ten sam układ w innych kolorach: środkowy plan z plakietką i jedynym pełnym przyciskiem.
-sl-panel-corex | panel-z-czterema | Powitanie z machającą dłonią, kafelki z okrągłymi kwotami i słupki, z których nie wynika żadna decyzja.
-sl-panel-lumen | panel-z-czterema | Wielka liczba, trzy małe kafelki i wykres słupkowy. Na plus krótkie wyjaśnienie zmiany po prawej.
-sl-iskry-spaceion | iskierki | Czteroramienna iskierka jako logo, powiększona na całą stopkę.
-sl-iskry-orbi | iskierki | Pastelowa, gradientowa kula jako twarz asystenta. Sześć stanów różni się głównie kształtem plamy, więc bez podpisu trudno je odróżnić.
+# AI slop: publiczne szablony. „-” zły wzorzec, „+” ta sama cecha użyta dobrze
+sl-calosc-caelo | strona-z-promptu | - Komplet domyślnych wyborów naraz: fiolet na czerni, plakietka nad każdym tytułem, trzy plany z wyróżnionym środkiem, rząd opinii. Osobno każdy jest w porządku.
+sl-grad-corex | fioletowy-gradient | - Fiolet w tle, w przycisku i w panelu, więc nic nie prowadzi wzroku. Nagłówek „Powering AI-Driven Growth” nie mówi, co to za produkt.
+sl-grad-chatfinity | fioletowy-gradient | + Mgiełka jest blada i kończy się za tekstem, a pod przyciskami widać prawdziwą rozmowę. Gradient jest tłem dla produktu, a nie zamiast niego.
+sl-karty-solveo | trzy-karty | - Sześć zalet, z których żadnej nie da się sprawdzić: „Built for daily use”, „Focused roadmap”. Ikony można zamienić miejscami i nic się nie zmieni.
+sl-karty-corex | trzy-karty | - Sześć równych kart z ikoną. Konkrety, jak „500+ tools”, giną, bo wyglądają tak samo jak ogólniki.
+sl-krem-ledger | krem-szeryf | + Też biuro rachunkowe, też krem, szeryf i kursywa. Działa, bo tekst jest konkretny: około 180 firm, jeden partner przy każdej, opłata ustalona z góry.
+sl-krem-lume | krem-szeryf | + Spokojne kolory pasują do spa, a szałwiowa zieleń wyróżnia je spośród stron z terakotą. Nagłówek mógłby powiedzieć więcej o samym miejscu.
+sl-neon-synthflows | czern-z-neonem | + Świeci tylko jeden pierścień i prowadzi wzrok do nagłówka. Tekst jest czysty, a przyciski mają jasną kolejność.
+sl-neon-verity | czern-z-neonem | + Jeden kolor i jedno miejsce ze światłem, na samym dole. Reszta to spokojna czerń i dużo powietrza.
+sl-szklo-sphereai | szklane-karty | + Szkło jest na jednym polu i widać przez nie falę, więc ma sens. Nagłówek jest duży. Uważaj tylko na drobny tekst w polu.
+sl-szklo-glasso | szklane-karty | + Szklane panele trzymają razem dużo różnych treści i budują nastrój. Ceną jest drobny tekst, który miejscami trudno przeczytać.
+sl-liczby-financetica | zmyslone-liczby | + Liczba dostała zdanie, które ją tłumaczy: ilu klientów odnawia umowę i jak długo zostają. Do pełni brakuje okresu i źródła.
+sl-hasla-spaceion | puste-hasla | - „Harness the power of AI” pasuje do każdego produktu z AI i nie mówi, co ten konkretny robi.
+sl-hasla-assistly | puste-hasla | - „Faster, smarter” bez odpowiedzi, szybciej od czego i o ile.
+sl-karta-lumen | karta-w-karcie | - Zaokrąglona karta, w niej ciemna ramka, a w niej kolejne ramki przy każdym wierszu. Trzy linie obok siebie tylko po to, żeby oddzielić trzy zdania.
+sl-sekcje-assistly | kazda-sekcja | - Na każdej podstronie wraca ten sam klocek: wyśrodkowany tytuł, a pod nim siatka jednakowych pudełek. Z daleka trudno odróżnić zespół od bloga.
+sl-cennik-corex | cennik-z-najpopularniejszym | - Środek jest podniesiony i świeci, a różnice trudno porównać: „Priority support”, „Advanced AI features”.
+sl-cennik-lumen | cennik-z-najpopularniejszym | + Układ prawie ten sam, ale różnice da się policzyć: źródła danych, pytania na dzień, cena za osobę. Plakietka stoi przy planie, który ma opis, dla kogo jest.
+sl-panel-corex | panel-z-czterema | - Powitanie z machającą dłonią, okrągłe kwoty i słupki, z których nie wynika żadna decyzja.
+sl-panel-lumen | panel-z-czterema | + Też wielka liczba, kafelki i słupki, ale obok jest zdanie, skąd wzięła się zmiana i co zrobić dalej.
+sl-iskry-spaceion | iskierki | - Iskierka jako logo na całą stopkę. Ten sam znak ma dziś tyle narzędzi AI, że nie pomaga zapamiętać marki.
+sl-iskry-orbi | iskierki | + Kula nie jest ozdobą, tylko pokazuje stan: słucha, myśli, błąd zmienia kolor na pomarańczowy. Podpis nadal jest potrzebny.

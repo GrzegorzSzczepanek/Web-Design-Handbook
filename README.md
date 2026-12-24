@@ -7,7 +7,7 @@ Wiesz, że strona ma wyglądać lepiej, ale nie wiesz, jak to nazwać? Tu znajdz
 ## Co jest w środku
 
 - **251 haseł** w jedenastu rozdziałach. Każde mówi, co to jest, jak tego użyć, na co uważać i co wkleić do AI.
-- **Galeria AI slopu**: 14 typowych wyników promptu „zrób mi nowoczesną stronę”, zrobionych celowo źle, z przełącznikiem na wersję po poprawce, listą kontrolną i promptem naprawczym. Przy większości także linki do publicznych szablonów, na których widać tę samą cechę.
+- **Galeria AI slopu**: 14 typowych wyników promptu „zrób mi nowoczesną stronę”, zrobionych celowo źle, z przełącznikiem na poprawkę w tym samym układzie i listą, co się zmieniło i dlaczego, listą kontrolną i promptem naprawczym. Przy większości także linki do publicznych szablonów z podpisem, czy cecha działa tam źle, czy dobrze.
 - **275 przykładów z prawdziwych stron i szablonów**, od sklepu z oliwą po Stripe, opisanych przy hasłach, których dotyczą.
 - **174 własne przykłady** w HTML i CSS, które można powiększyć i skopiować.
 - **72 palety z rolami kolorów** i **348 kombinacji Sanzo Wady**, pokazane od razu na stronie, w panelu i w artykule.

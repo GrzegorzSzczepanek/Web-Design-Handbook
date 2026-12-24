@@ -2858,7 +2858,8 @@
     ],
     "st": "Caelo, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/caelo/",
-    "op": "Cały zestaw naraz: wyśrodkowany nagłówek, fiolet na czerni, plakietka nad tytułem, trzy plany z wyróżnionym środkiem i rząd opinii.",
+    "op": "Komplet domyślnych wyborów naraz: fiolet na czerni, plakietka nad każdym tytułem, trzy plany z wyróżnionym środkiem, rząd opinii. Osobno każdy jest w porządku.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2868,7 +2869,8 @@
     ],
     "st": "CoreX, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/corex/",
-    "op": "Fioletowa poświata, plakietka NEW, wyśrodkowany nagłówek z jednym słowem inną czcionką i zrzut panelu pod przyciskiem.",
+    "op": "Fiolet w tle, w przycisku i w panelu, więc nic nie prowadzi wzroku. Nagłówek „Powering AI-Driven Growth” nie mówi, co to za produkt.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2878,7 +2880,8 @@
     ],
     "st": "ChatFinity, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/chatfinity/",
-    "op": "Jasna odmiana: liliowa mgiełka, plakietka, dwa przyciski obok siebie i kursywa szeryfowa w połowie nagłówka.",
+    "op": "Mgiełka jest blada i kończy się za tekstem, a pod przyciskami widać prawdziwą rozmowę. Gradient jest tłem dla produktu, a nie zamiast niego.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2888,7 +2891,8 @@
     ],
     "st": "Solveo, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/solveo/",
-    "op": "Sześć kart tej samej wielkości: kolorowe kółko z ikoną, dwa lub trzy słowa i jedno zdanie. Żadna nie jest ważniejsza od innych.",
+    "op": "Sześć zalet, z których żadnej nie da się sprawdzić: „Built for daily use”, „Focused roadmap”. Ikony można zamienić miejscami i nic się nie zmieni.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2898,7 +2902,8 @@
     ],
     "st": "CoreX, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/corex/",
-    "op": "Ta sama siatka na ciemnym tle. Ikona w kwadraciku, tytuł i opis powtórzone sześć razy.",
+    "op": "Sześć równych kart z ikoną. Konkrety, jak „500+ tools”, giną, bo wyglądają tak samo jak ogólniki.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2908,7 +2913,8 @@
     ],
     "st": "LEDGER & CO., szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/ledger-co/",
-    "op": "Kremowe tło, cienki szeryf, ostatnie słowo kursywą i małe wersaliki z numerem nad nagłówkiem. Terakoty tu nie ma.",
+    "op": "Też biuro rachunkowe, też krem, szeryf i kursywa. Działa, bo tekst jest konkretny: około 180 firm, jeden partner przy każdej, opłata ustalona z góry.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2918,7 +2924,8 @@
     ],
     "st": "Lumé, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/lum/",
-    "op": "Krem i szeryf przy zupełnie innej branży, tym razem z szałwiową zielenią zamiast terakoty.",
+    "op": "Spokojne kolory pasują do spa, a szałwiowa zieleń wyróżnia je spośród stron z terakotą. Nagłówek mógłby powiedzieć więcej o samym miejscu.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2928,7 +2935,8 @@
     ],
     "st": "Synthflows, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/synthflows/",
-    "op": "Prawie czarne tło, świecący pierścień za nagłówkiem i gwiazdki z informacją o zaufaniu klientów.",
+    "op": "Świeci tylko jeden pierścień i prowadzi wzrok do nagłówka. Tekst jest czysty, a przyciski mają jasną kolejność.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2938,7 +2946,8 @@
     ],
     "st": "Verity, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/verity/",
-    "op": "Czerń i jeden świecący kolor na dole. Do tego plakietka i dwa przyciski na środku.",
+    "op": "Jeden kolor i jedno miejsce ze światłem, na samym dole. Reszta to spokojna czerń i dużo powietrza.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2948,7 +2957,8 @@
     ],
     "st": "SphereAI, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/sphereai/",
-    "op": "Półprzezroczyste pole i plakietki na niebieskich falach. Jasny tekst traci czytelność tam, gdzie tło jaśnieje.",
+    "op": "Szkło jest na jednym polu i widać przez nie falę, więc ma sens. Nagłówek jest duży. Uważaj tylko na drobny tekst w polu.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2958,17 +2968,19 @@
     ],
     "st": "Glasso, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/glasso/",
-    "op": "Cała strona z matowych, szklanych paneli. Drobny tekst leży na rozmytym tle o zmiennej jasności.",
+    "op": "Szklane panele trzymają razem dużo różnych treści i budują nastrój. Ceną jest drobny tekst, który miejscami trudno przeczytać.",
+    "w": "dobrze",
     "ob": 0
    },
    {
-    "img": "sl-liczby-synthflows",
+    "img": "sl-liczby-financetica",
     "h": [
      "zmyslone-liczby-i-opinie"
     ],
-    "st": "Synthflows, szablon Framer",
-    "u": "https://www.framer.com/marketplace/templates/synthflows/",
-    "op": "Cztery wielkie liczby bez źródła i daty. W szablonie to miejsca do wypełnienia, na gotowej stronie trzeba wstawić własne albo usunąć sekcję.",
+    "st": "Financetica, szablon Framer",
+    "u": "https://www.framer.com/marketplace/templates/financetica/",
+    "op": "Liczba dostała zdanie, które ją tłumaczy: ilu klientów odnawia umowę i jak długo zostają. Do pełni brakuje okresu i źródła.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -2979,6 +2991,7 @@
     "st": "Spaceion, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/spaceion/",
     "op": "„Harness the power of AI” pasuje do każdego produktu z AI i nie mówi, co ten konkretny robi.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2989,6 +3002,7 @@
     "st": "Assistly, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/assistly/",
     "op": "„Faster, smarter” bez odpowiedzi, szybciej od czego i o ile.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -2998,17 +3012,19 @@
     ],
     "st": "Lumen HQ, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/lumen-hq/",
-    "op": "Zaokrąglona karta, a w niej kolejne zaokrąglone ramki przy każdym wierszu.",
+    "op": "Zaokrąglona karta, w niej ciemna ramka, a w niej kolejne ramki przy każdym wierszu. Trzy linie obok siebie tylko po to, żeby oddzielić trzy zdania.",
+    "w": "zle",
     "ob": 0
    },
    {
-    "img": "sl-sekcje-sphereai",
+    "img": "sl-sekcje-assistly",
     "h": [
      "kazda-sekcja-taka-sama"
     ],
-    "st": "SphereAI, szablon Framer",
-    "u": "https://www.framer.com/marketplace/templates/sphereai/",
-    "op": "Wyśrodkowany tytuł, zdanie, karty, przycisk i od nowa. Rytm powtarza się na wszystkich trzech widokach.",
+    "st": "Assistly, szablon Framer",
+    "u": "https://www.framer.com/marketplace/templates/assistly/",
+    "op": "Na każdej podstronie wraca ten sam klocek: wyśrodkowany tytuł, a pod nim siatka jednakowych pudełek. Z daleka trudno odróżnić zespół od bloga.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -3018,7 +3034,8 @@
     ],
     "st": "CoreX, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/corex/",
-    "op": "Trzy plany, środkowy podniesiony, obrysowany i z plakietką „Most Popular”.",
+    "op": "Środek jest podniesiony i świeci, a różnice trudno porównać: „Priority support”, „Advanced AI features”.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -3028,7 +3045,8 @@
     ],
     "st": "Lumen HQ, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/lumen-hq/",
-    "op": "Ten sam układ w innych kolorach: środkowy plan z plakietką i jedynym pełnym przyciskiem.",
+    "op": "Układ prawie ten sam, ale różnice da się policzyć: źródła danych, pytania na dzień, cena za osobę. Plakietka stoi przy planie, który ma opis, dla kogo jest.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -3038,7 +3056,8 @@
     ],
     "st": "CoreX, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/corex/",
-    "op": "Powitanie z machającą dłonią, kafelki z okrągłymi kwotami i słupki, z których nie wynika żadna decyzja.",
+    "op": "Powitanie z machającą dłonią, okrągłe kwoty i słupki, z których nie wynika żadna decyzja.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -3048,7 +3067,8 @@
     ],
     "st": "Lumen HQ, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/lumen-hq/",
-    "op": "Wielka liczba, trzy małe kafelki i wykres słupkowy. Na plus krótkie wyjaśnienie zmiany po prawej.",
+    "op": "Też wielka liczba, kafelki i słupki, ale obok jest zdanie, skąd wzięła się zmiana i co zrobić dalej.",
+    "w": "dobrze",
     "ob": 0
    },
    {
@@ -3058,7 +3078,8 @@
     ],
     "st": "Spaceion, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/spaceion/",
-    "op": "Czteroramienna iskierka jako logo, powiększona na całą stopkę.",
+    "op": "Iskierka jako logo na całą stopkę. Ten sam znak ma dziś tyle narzędzi AI, że nie pomaga zapamiętać marki.",
+    "w": "zle",
     "ob": 0
    },
    {
@@ -3068,7 +3089,8 @@
     ],
     "st": "Orbi Assistant, szablon Framer",
     "u": "https://www.framer.com/marketplace/templates/orbi-assistant/",
-    "op": "Pastelowa, gradientowa kula jako twarz asystenta. Sześć stanów różni się głównie kształtem plamy, więc bez podpisu trudno je odróżnić.",
+    "op": "Kula nie jest ozdobą, tylko pokazuje stan: słucha, myśli, błąd zmienia kolor na pomarańczowy. Podpis nadal jest potrzebny.",
+    "w": "dobrze",
     "ob": 0
    }
   ]
